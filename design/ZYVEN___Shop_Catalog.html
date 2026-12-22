@@ -1,0 +1,769 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZYVEN — Shop Wireless Headphones &amp; Studio Audio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="434a57e0c2da8037===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'finish-obsidian': '#111318',
+        'finish-silver': '#D8DCE6',
+        'finish-electric': '#2563EB',
+        'finish-titanium': '#525866',
+        'light-primary': '#1D4ED8',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#475569',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#F8FAFC',
+        'light-on-surface': '#0F172A',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'dark-primary': '#60A5FA',
+        'dark-on-primary': '#061539',
+        'dark-primary-container': '#1E3A8A',
+        'dark-on-primary-container': '#DBEAFE',
+        'dark-secondary': '#94A3B8',
+        'dark-on-secondary': '#0F172A',
+        'dark-tertiary': '#38BDF8',
+        'dark-on-tertiary': '#082F49',
+        'dark-error': '#F87171',
+        'dark-on-error': '#450A0A',
+        'dark-background': '#0A0B0E',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0A0B0E',
+        'dark-surface-container-lowest': '#07080A',
+        'dark-surface-container-low': '#111318',
+        'dark-surface-container': '#161922',
+        'dark-surface-container-high': '#1E222D',
+        'dark-surface-container-highest': '#272C3A',
+        'dark-on-surface': '#F1F5F9',
+        'dark-on-surface-variant': '#94A3B8',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#2E3445',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '64px',
+        'section': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.75px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '350ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    html, body { font-family: 'Poppins', sans-serif; }
+    .material-symbols-outlined {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .glass-panel {
+      background: rgba(22, 25, 34, 0.48);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 16px 40px rgba(0, 0, 0, 0.35);
+    }
+    .hero-headphone-cutout {
+      mix-blend-mode: lighten;
+      -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 54%, rgba(0, 0, 0, 0.6) 70%, transparent 88%);
+      mask-image: radial-gradient(circle at 50% 50%, #000 54%, rgba(0, 0, 0, 0.6) 70%, transparent 88%);
+    }
+    .catalog-card {
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary overflow-x-hidden">
+
+  <!-- Sticky Glassmorphic Store Header -->
+  <header class="sticky top-0 z-50 border-b border-white/15 bg-dark-surface/70 backdrop-blur-2xl">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <a href="../soniq/SoniqLanding.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-sm">
+        <span class="w-2.5 h-2.5 rounded-full bg-dark-primary"></span>
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg tracking-tight text-dark-on-surface">ZYVEN</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="ZyvenShop.html" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-primary transition-colors duration-state-change">Shop</a>
+        <a href="../soniq/SoniqLanding.html#technology" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Technology</a>
+        <a href="../soniq/SoniqLanding.html#exploded" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Engineering</a>
+        <a href="../zyven-support/ZyvenSupport.html" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Support</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="open-auth-btn" type="button" aria-label="User profile: golnaz moradabadi" class="inline-flex items-center gap-gutter-xs px-4 py-2.5 rounded-xl glass-panel text-dark-on-surface hover:bg-dark-surface-container-highest/70 transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+          <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">account_circle</span>
+          <span id="nav-auth-label" data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap">golnaz moradabadi</span>
+        </button>
+
+        <button id="open-cart-btn" type="button" aria-label="Open shopping cart" class="relative inline-flex items-center gap-gutter-sm px-4 py-2.5 rounded-xl glass-panel text-dark-on-surface hover:bg-dark-surface-container-highest/70 transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Bag</span>
+          <span id="nav-cart-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-5 h-5 px-1.5 rounded-full bg-dark-primary text-dark-on-primary tabular-nums">
+            <span id="nav-cart-count" data-design-text-token="label-sm" class="text-label-sm">1</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="min-h-screen">
+    <!-- Filter & Sort Toolbar -->
+    <section class="py-gutter-xl px-gutter-lg bg-dark-surface border-b border-white/10">
+      <div class="max-w-7xl mx-auto flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md">
+        <div class="flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="Product categories">
+          <button type="button" data-filter="all" class="cat-pill px-4 py-2 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors">
+            <span data-design-text-token="label-lg">All Audio (6)</span>
+          </button>
+          <button type="button" data-filter="anc" class="cat-pill px-4 py-2 rounded-full glass-panel text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg transition-colors">
+            <span data-design-text-token="label-lg">Wireless ANC</span>
+          </button>
+          <button type="button" data-filter="studio" class="cat-pill px-4 py-2 rounded-full glass-panel text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg transition-colors">
+            <span data-design-text-token="label-lg">Studio Reference</span>
+          </button>
+          <button type="button" data-filter="accessories" class="cat-pill px-4 py-2 rounded-full glass-panel text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg transition-colors">
+            <span data-design-text-token="label-lg">Accessories</span>
+          </button>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <div class="relative">
+            <input id="catalog-search" type="search" placeholder="Search models..." aria-label="Search headphones" class="w-56 px-4 py-2.5 rounded-xl glass-panel text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+          </div>
+          <select id="catalog-sort" aria-label="Sort products" class="px-4 py-2.5 rounded-xl glass-panel text-dark-on-surface font-label text-label-lg bg-dark-surface-container focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <option value="featured">Sort: Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Catalog Grid -->
+    <section class="py-section-sm px-gutter-lg bg-dark-surface">
+      <div id="catalog-grid" class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+        <!-- 1. ZYVEN ONE -->
+        <article data-cat="anc" data-name="ZYVEN ONE" data-price="349" data-href="../zyven-product/ZyvenProductDetail.html" class="catalog-card group cursor-pointer rounded-xl glass-panel p-gutter-lg flex flex-col justify-between gap-gutter-md transition-all duration-300 hover:-translate-y-1.5 hover:border-dark-primary/60 hover:shadow-[0_20px_50px_rgba(96,165,250,0.16)]">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="relative rounded-lg bg-dark-surface-container-lowest/70 overflow-hidden aspect-square">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_vDSXTUxOyoqvbvCVrNpbMHqbjtNnV7JJouphlgpgoyYQGxapJYAv4lNk37HdljJaWHWtP6Cmc-Bhv3WCZEfjPuVTpfYTZsA9pWm_l57766aRqrYY6B6ebKFhcr0IgCZvRZz-Y4RnjV2pb2O-5j6jEtku1vGqbpuXjXviK1VkBU0AU0nguhwDE8wjDuXvBAEBavf19bDz_xs4SDAfB0m_KdU8dhD_iWejlRPbnrJ2E17DJA" alt="ZYVEN ONE flagship wireless headphones" class="w-full h-full object-cover hero-headphone-cutout transition-transform duration-500 group-hover:scale-105" data-stitch-original-src="93bf39d4b9d1fdd3===../../images/soniq_one.jpg">
+              <span data-design-text-token="label-sm" class="absolute top-3 left-3 px-3 py-1 rounded-full glass-panel text-dark-primary text-label-sm uppercase">Bestseller</span>
+              <span class="absolute bottom-3 right-3 inline-flex items-center gap-1 px-3 py-1.5 rounded-full glass-panel text-dark-on-surface opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                <span data-design-text-token="label-sm" class="text-label-sm">View</span>
+                <span class="material-symbols-outlined text-body-md text-dark-primary" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+            <div class="flex items-baseline justify-between gap-gutter-sm">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface group-hover:text-dark-primary transition-colors">ZYVEN ONE</h2>
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface tabular-nums">$349</span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="text-label-sm text-dark-tertiary">★ 4.9 (1,420)</span>
+              <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary">SKU ZYV-01</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+              40mm titanium drivers, -48dB adaptive ANC, and 50-hour battery life in anodized aluminum.
+            </p>
+          </div>
+          <div class="flex items-center justify-between pt-gutter-sm border-t border-white/10">
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant">Finish: <strong class="selected-color-text text-dark-on-surface">Graphite</strong></span>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" aria-label="Graphite" data-color="Graphite" class="color-swatch w-5 h-5 rounded-full bg-finish-obsidian ring-2 ring-dark-primary ring-offset-2 ring-offset-dark-surface-container-low"></button>
+              <button type="button" aria-label="Silver" data-color="Silver" class="color-swatch w-5 h-5 rounded-full bg-finish-silver border border-dark-outline"></button>
+              <button type="button" aria-label="Electric Blue" data-color="Electric Blue" class="color-swatch w-5 h-5 rounded-full bg-finish-electric border border-dark-outline"></button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. ZYVEN PRO -->
+        <article data-cat="studio" data-name="ZYVEN PRO" data-price="449" data-href="../zyven-product/ZyvenProductDetail.html" class="catalog-card group cursor-pointer rounded-xl glass-panel p-gutter-lg flex flex-col justify-between gap-gutter-md transition-all duration-300 hover:-translate-y-1.5 hover:border-dark-primary/60 hover:shadow-[0_20px_50px_rgba(96,165,250,0.16)]">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="relative rounded-lg bg-dark-surface-container-lowest/70 overflow-hidden aspect-square">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAuckQpV7Ytc48-QvtYjVkY6Dtm3yhS6dRhIdNlBOH0WI85pgYfzaCFlAdGTf-2YfrFNRfKQgObyygi1XdmB0wp3DTevjBDxyUHgBQtR2-T_JkPQO2BpXYrnQ-TUlZm14dxS5F9VLT8Ats3EBgLz1VmBE3TKDBl2SS1bCzhRqjko90Nl2BQAchwuqZ6ZDXvveQWXcGlg2o5l9AloOpktm7CUIIg5FJTvReGIgm7bCs-UleL" alt="ZYVEN PRO planar studio headphones" class="w-full h-full object-cover hero-headphone-cutout transition-transform duration-500 group-hover:scale-105" data-stitch-original-src="b6ec686740323dad===../../images/soniq_pro.jpg">
+              <span data-design-text-token="label-sm" class="absolute top-3 left-3 px-3 py-1 rounded-full glass-panel text-dark-on-surface text-label-sm uppercase">Studio Reference</span>
+              <span class="absolute bottom-3 right-3 inline-flex items-center gap-1 px-3 py-1.5 rounded-full glass-panel text-dark-on-surface opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                <span data-design-text-token="label-sm" class="text-label-sm">View</span>
+                <span class="material-symbols-outlined text-body-md text-dark-primary" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+            <div class="flex items-baseline justify-between gap-gutter-sm">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface group-hover:text-dark-primary transition-colors">ZYVEN PRO</h2>
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface tabular-nums">$449</span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="text-label-sm text-dark-tertiary">★ 5.0 (680)</span>
+              <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary">SKU ZYV-PRO</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+              Planar-magnetic transducers with dual Z2 DSP and 24-bit/192kHz lossless USB-C mastering DAC.
+            </p>
+          </div>
+          <div class="flex items-center justify-between pt-gutter-sm border-t border-white/10">
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant">Finish: <strong class="selected-color-text text-dark-on-surface">Titanium</strong></span>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" aria-label="Titanium" data-color="Titanium" class="color-swatch w-5 h-5 rounded-full bg-finish-titanium ring-2 ring-dark-primary ring-offset-2 ring-offset-dark-surface-container-low"></button>
+              <button type="button" aria-label="Graphite" data-color="Graphite" class="color-swatch w-5 h-5 rounded-full bg-finish-obsidian border border-dark-outline"></button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. ZYVEN AIR -->
+        <article data-cat="anc" data-name="ZYVEN AIR" data-price="279" data-href="../zyven-product/ZyvenProductDetail.html" class="catalog-card group cursor-pointer rounded-xl glass-panel p-gutter-lg flex flex-col justify-between gap-gutter-md transition-all duration-300 hover:-translate-y-1.5 hover:border-dark-primary/60 hover:shadow-[0_20px_50px_rgba(96,165,250,0.16)]">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="relative rounded-lg bg-dark-surface-container-lowest/70 overflow-hidden aspect-square">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBIsbOz7u6dg_hiTOgcHl1jkZruvMHJ3nMCdKrifGdtg7LE7cmOHu4S-LMqnS0g_D5iJTUqvgBmEkSQfpxfgLJcJFjo0Pq52JS3Yb2-UJV6Q63d264EV9j5T7yzrxrpHLAymoaTWNUCpn-R_gcS1MPRzZYgedq0yrK3YN0xp2VZzB9FLaDlp1Szvx5rOuygJKGGAX1f4KAAkjEoRYvPKd3NgHsfe2ZQoTuxqORyqfVltILczw" alt="ZYVEN AIR ultralight wireless headphones" class="w-full h-full object-cover hero-headphone-cutout transition-transform duration-500 group-hover:scale-105" data-stitch-original-src="b658d7311213f2f3===../../images/soniq_air.jpg">
+              <span data-design-text-token="label-sm" class="absolute top-3 left-3 px-3 py-1 rounded-full glass-panel text-dark-on-surface text-label-sm uppercase">Ultralight 210g</span>
+              <span class="absolute bottom-3 right-3 inline-flex items-center gap-1 px-3 py-1.5 rounded-full glass-panel text-dark-on-surface opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                <span data-design-text-token="label-sm" class="text-label-sm">View</span>
+                <span class="material-symbols-outlined text-body-md text-dark-primary" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+            <div class="flex items-baseline justify-between gap-gutter-sm">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface group-hover:text-dark-primary transition-colors">ZYVEN AIR</h2>
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface tabular-nums">$279</span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="text-label-sm text-dark-tertiary">★ 4.8 (915)</span>
+              <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary">SKU ZYV-AIR</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+              Featherweight 210g travel architecture with breathable acoustic knit and 40-hour ANC endurance.
+            </p>
+          </div>
+          <div class="flex items-center justify-between pt-gutter-sm border-t border-white/10">
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant">Finish: <strong class="selected-color-text text-dark-on-surface">Silver</strong></span>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" aria-label="Silver" data-color="Silver" class="color-swatch w-5 h-5 rounded-full bg-finish-silver ring-2 ring-dark-primary ring-offset-2 ring-offset-dark-surface-container-low"></button>
+              <button type="button" aria-label="Electric Blue" data-color="Electric Blue" class="color-swatch w-5 h-5 rounded-full bg-finish-electric border border-dark-outline"></button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. ZYVEN STUDIO OPEN -->
+        <article data-cat="studio" data-name="ZYVEN STUDIO OPEN" data-price="399" data-href="../zyven-product/ZyvenProductDetail.html" class="catalog-card group cursor-pointer rounded-xl glass-panel p-gutter-lg flex flex-col justify-between gap-gutter-md transition-all duration-300 hover:-translate-y-1.5 hover:border-dark-primary/60 hover:shadow-[0_20px_50px_rgba(96,165,250,0.16)]">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="relative rounded-lg bg-dark-surface-container-lowest/70 overflow-hidden aspect-square">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDm5BJ5gB-7-kDe0c7r2sKzQM8Ht3enQzRf1V3fujuClpYXxAUYXoOz1PRUfww-X61xkILy2XvIOLua2pB-uIt81WhGPYZI1637RVP12YNNrpRNv7MEHszlEwzmdOFxJEm6ypNSBAiBX-XcygKvlD867oHNp2f__P0UeA0GsfatdPCVCLheX5fCICF-9kAuNhfvFEPkNXs-hkZUF1eq6DDAIyYcyVk6F40MOm1yU-47eM2htZK-pHKz" alt="ZYVEN STUDIO OPEN open-back mastering headphones" class="w-full h-full object-cover hero-headphone-cutout transition-transform duration-500 group-hover:scale-105" data-stitch-original-src="a3d0b843d9883120===../../images/showcase_black.jpg">
+              <span data-design-text-token="label-sm" class="absolute top-3 left-3 px-3 py-1 rounded-full glass-panel text-dark-on-surface text-label-sm uppercase">Open-Back</span>
+              <span class="absolute bottom-3 right-3 inline-flex items-center gap-1 px-3 py-1.5 rounded-full glass-panel text-dark-on-surface opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                <span data-design-text-token="label-sm" class="text-label-sm">View</span>
+                <span class="material-symbols-outlined text-body-md text-dark-primary" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+            <div class="flex items-baseline justify-between gap-gutter-sm">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface group-hover:text-dark-primary transition-colors">ZYVEN STUDIO</h2>
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface tabular-nums">$399</span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="text-label-sm text-dark-tertiary">★ 4.9 (410)</span>
+              <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary">SKU ZYV-STD</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+              Open-back acoustic mesh with 50mm beryllium drivers and braided 6.35mm + XLR studio cables.
+            </p>
+          </div>
+          <div class="flex items-center justify-between pt-gutter-sm border-t border-white/10">
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant">Finish: <strong class="selected-color-text text-dark-on-surface">Obsidian</strong></span>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" aria-label="Obsidian" data-color="Obsidian" class="color-swatch w-5 h-5 rounded-full bg-finish-obsidian ring-2 ring-dark-primary ring-offset-2 ring-offset-dark-surface-container-low"></button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. ZYVEN MIDNIGHT EDITION -->
+        <article data-cat="anc" data-name="ZYVEN ONE MIDNIGHT" data-price="369" data-href="../zyven-product/ZyvenProductDetail.html" class="catalog-card group cursor-pointer rounded-xl glass-panel p-gutter-lg flex flex-col justify-between gap-gutter-md transition-all duration-300 hover:-translate-y-1.5 hover:border-dark-primary/60 hover:shadow-[0_20px_50px_rgba(96,165,250,0.16)]">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="relative rounded-lg bg-dark-surface-container-lowest/70 overflow-hidden aspect-square">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA8sg-J6WHHiaF9csPKzfmD0enN_L8ZeF2OecQEiSKK8O8Du1vzQoWh83oZ2yeaY2qlU4aOF0Htxg55tFEE4im1r0EeUYT6lk6fDRyYhLFRhcU_iyJOUGIVYKzkz904E1mpEpJ8zQQ7nwvXq085pxYsUrvHdHHBUGIigh29jmyYAFC8NiLpKVMXJQwyw_qZ3WIOMr6zJCpWylvL9_MZe6rfqubnnSfHSPTxV4mIFki0UaS4taAYW_r2VdiO" alt="ZYVEN ONE Midnight Edition headphones" class="w-full h-full object-cover hero-headphone-cutout transition-transform duration-500 group-hover:scale-105" data-stitch-original-src="bb82492ac82159b4===../../images/showcase_midnight.jpg">
+              <span data-design-text-token="label-sm" class="absolute top-3 left-3 px-3 py-1 rounded-full glass-panel text-dark-primary text-label-sm uppercase">Limited Drop</span>
+              <span class="absolute bottom-3 right-3 inline-flex items-center gap-1 px-3 py-1.5 rounded-full glass-panel text-dark-on-surface opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                <span data-design-text-token="label-sm" class="text-label-sm">View</span>
+                <span class="material-symbols-outlined text-body-md text-dark-primary" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+            <div class="flex items-baseline justify-between gap-gutter-sm">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface group-hover:text-dark-primary transition-colors">ZYVEN MIDNIGHT</h2>
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface tabular-nums">$369</span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="text-label-sm text-dark-tertiary">★ 5.0 (290)</span>
+              <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary">SKU ZYV-MDN</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+              Deep cobalt-anodized edition of ZYVEN ONE with Alcantara headband trim and serialized badge.
+            </p>
+          </div>
+          <div class="flex items-center justify-between pt-gutter-sm border-t border-white/10">
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant">Finish: <strong class="selected-color-text text-dark-on-surface">Electric Blue</strong></span>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" aria-label="Electric Blue" data-color="Electric Blue" class="color-swatch w-5 h-5 rounded-full bg-finish-electric ring-2 ring-dark-primary ring-offset-2 ring-offset-dark-surface-container-low"></button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. ZYVEN DOCK PRO -->
+        <article data-cat="accessories" data-name="ZYVEN DOCK PRO" data-price="89" data-href="../zyven-product/ZyvenProductDetail.html" class="catalog-card group cursor-pointer rounded-xl glass-panel p-gutter-lg flex flex-col justify-between gap-gutter-md transition-all duration-300 hover:-translate-y-1.5 hover:border-dark-primary/60 hover:shadow-[0_20px_50px_rgba(96,165,250,0.16)]">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="relative rounded-lg bg-dark-surface-container-lowest/70 overflow-hidden aspect-square">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBacaD_1WK9BjTLmrffUB3pwMj2LpPmNVrsr1mkrAIKNuZV-ct19UiEeDQ1ARrie4I9DhR1FVOzomo3fPYls7Wss2N-IariYkSPftpgfXjXInntG5NZumC84Di-k_h3iv1hSR1UfgMhbLdPXQdWtS9FVX2Ie_R4Pacwn7U-lcM2wn29ToHhwmyp5At2O9A0D6eEj5j-YiA_4FmufUaqs1lq2yRjO9OhtbnpbyNE7poFYhSgJZBFLRAdihI" alt="ZYVEN DOCK PRO aluminum charging stand" class="w-full h-full object-cover hero-headphone-cutout transition-transform duration-500 group-hover:scale-105" data-stitch-original-src="b0fbf7dac31ee85c===../../images/showcase_silver.jpg">
+              <span data-design-text-token="label-sm" class="absolute top-3 left-3 px-3 py-1 rounded-full glass-panel text-dark-on-surface text-label-sm uppercase">Accessory</span>
+              <span class="absolute bottom-3 right-3 inline-flex items-center gap-1 px-3 py-1.5 rounded-full glass-panel text-dark-on-surface opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                <span data-design-text-token="label-sm" class="text-label-sm">View</span>
+                <span class="material-symbols-outlined text-body-md text-dark-primary" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+            <div class="flex items-baseline justify-between gap-gutter-sm">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface group-hover:text-dark-primary transition-colors">ZYVEN DOCK PRO</h2>
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface tabular-nums">$89</span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="text-label-sm text-dark-tertiary">★ 4.9 (340)</span>
+              <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary">SKU ZYV-DCK</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+              Weighted CNC aluminum desk stand with magnetic USB-C rapid charge pogo pins for all ZYVEN models.
+            </p>
+          </div>
+          <div class="flex items-center justify-between pt-gutter-sm border-t border-white/10">
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant">Finish: <strong class="selected-color-text text-dark-on-surface">Silver</strong></span>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" aria-label="Silver" data-color="Silver" class="color-swatch w-5 h-5 rounded-full bg-finish-silver ring-2 ring-dark-primary ring-offset-2 ring-offset-dark-surface-container-low"></button>
+              <button type="button" aria-label="Graphite" data-color="Graphite" class="color-swatch w-5 h-5 rounded-full bg-finish-obsidian border border-dark-outline"></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Side-by-Side Spec Comparison Table -->
+    <section class="py-section-sm px-gutter-lg bg-dark-surface-container-low border-t border-white/10">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">Technical Comparison</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface">Compare ZYVEN Models</h2>
+        </div>
+
+        <div class="rounded-xl glass-panel overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-white/10">
+                <th class="p-gutter-lg"><span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant uppercase">Specification</span></th>
+                <th class="p-gutter-lg"><span data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">ZYVEN ONE</span></th>
+                <th class="p-gutter-lg"><span data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">ZYVEN PRO</span></th>
+                <th class="p-gutter-lg"><span data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">ZYVEN AIR</span></th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-white/10">
+              <tr>
+                <td class="p-gutter-lg"><span data-design-text-token="body-md" class="text-body-md text-dark-on-surface-variant">Acoustic Driver</span></td>
+                <td class="p-gutter-lg"><span data-design-text-token="body-md" class="text-body-md text-dark-on-surface">40mm Titanium Dome</span></td>
+                <td class="p-gutter-lg"><span data-design-text-token="body-md" class="text-body-md text-dark-on-surface">50mm Planar-Magnetic</span></td>
+                <td class="p-gutter-lg"><span data-design-text-token="body-md" class="text-body-md text-dark-on-surface">38mm Neodymium</span></td>
+              </tr>
+              <tr>
+                <td class="p-gutter-lg"><span data-design-text-token="body-md" class="text-body-md text-dark-on-surface-variant">Noise Cancellation</span></td>
+                <td class="p-gutter-lg"><span data-design-text-token="body-md" class="text-body-md text-dark-primary tabular-nums">-48 dB Adaptive</span></td>
+                <td class="p-gutter-lg"><span data-design-text-token="body-md" class="text-body-md text-dark-primary tabular-nums">-50 dB Dual-DSP</span></td>
+                <td class="p-gutter-lg"><span data-design-text-token="body-md" class="text-body-md text-dark-on-surface tabular-nums">-42 dB Hybrid</span></td>
+              </tr>
+              <tr>
+                <td class="p-gutter-lg"><span data-design-text-token="body-md" class="text-body-md text-dark-on-surface-variant">Battery Life</span></td>
+                <td class="p-gutter-lg"><span data-design-text-token="body-md" class="text-body-md text-dark-on-surface tabular-nums">50 Hours</span></td>
+                <td class="p-gutter-lg"><span data-design-text-token="body-md" class="text-body-md text-dark-on-surface tabular-nums">42 Hours + Lossless USB-C</span></td>
+                <td class="p-gutter-lg"><span data-design-text-token="body-md" class="text-body-md text-dark-on-surface tabular-nums">40 Hours</span></td>
+              </tr>
+              <tr>
+                <td class="p-gutter-lg"><span data-design-text-token="body-md" class="text-body-md text-dark-on-surface-variant">Weight</span></td>
+                <td class="p-gutter-lg"><span data-design-text-token="body-md" class="text-body-md text-dark-on-surface tabular-nums">285 g</span></td>
+                <td class="p-gutter-lg"><span data-design-text-token="body-md" class="text-body-md text-dark-on-surface tabular-nums">315 g</span></td>
+                <td class="p-gutter-lg"><span data-design-text-token="body-md" class="text-body-md text-dark-primary tabular-nums">210 g</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Spacious High-Contrast Glassmorphic Store Footer -->
+  <footer class="relative bg-dark-surface-container-lowest/90 backdrop-blur-2xl border-t border-white/15 pt-section-sm pb-gutter-xl px-gutter-lg overflow-hidden">
+    <div class="relative z-10 max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+      <div class="rounded-2xl glass-panel p-gutter-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-x-gutter-xl gap-y-gutter-xl">
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-2.5 h-2.5 rounded-full bg-dark-primary"></span>
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">ZYVEN AUDIO</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface/90 max-w-sm leading-relaxed">
+            Precision acoustic instruments engineered for creators and audiophiles. Subscribe for firmware releases and early-access drops.
+          </p>
+        </div>
+
+        <div class="lg:col-span-2 flex flex-col gap-3">
+          <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase mb-1">Shop</span>
+          <a href="../zyven-product/ZyvenProductDetail.html" data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface hover:text-dark-primary py-0.5 transition-colors">ZYVEN ONE</a>
+          <a href="../zyven-product/ZyvenProductDetail.html" data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface hover:text-dark-primary py-0.5 transition-colors">ZYVEN PRO</a>
+          <a href="../zyven-product/ZyvenProductDetail.html" data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface hover:text-dark-primary py-0.5 transition-colors">ZYVEN AIR</a>
+          <a href="../zyven-checkout/ZyvenCheckout.html" data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface hover:text-dark-primary py-0.5 transition-colors">Checkout</a>
+        </div>
+
+        <div class="lg:col-span-2 flex flex-col gap-3">
+          <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase mb-1">Customer Care</span>
+          <a href="../zyven-support/ZyvenSupport.html" data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface hover:text-dark-primary py-0.5 transition-colors">Order Tracking</a>
+          <a href="../zyven-support/ZyvenSupport.html" data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface hover:text-dark-primary py-0.5 transition-colors">30-Day Returns</a>
+          <a href="../zyven-support/ZyvenSupport.html" data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface hover:text-dark-primary py-0.5 transition-colors">2-Year Warranty</a>
+          <a href="mailto:support@zyvenaudio.com" data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface hover:text-dark-primary py-0.5 transition-colors">support@zyvenaudio.com</a>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col gap-3">
+          <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase mb-1">Secure Checkout</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface/90 leading-relaxed">
+            256-bit SSL encrypted payments. Free worldwide express courier on all orders.
+          </p>
+          <div class="flex flex-wrap gap-2 pt-2">
+            <span data-design-text-token="label-sm" class="px-3.5 py-1.5 rounded-md bg-dark-surface-container-high border border-white/15 text-label-sm text-dark-on-surface">VISA</span>
+            <span data-design-text-token="label-sm" class="px-3.5 py-1.5 rounded-md bg-dark-surface-container-high border border-white/15 text-label-sm text-dark-on-surface">MASTERCARD</span>
+            <span data-design-text-token="label-sm" class="px-3.5 py-1.5 rounded-md bg-dark-surface-container-high border border-white/15 text-label-sm text-dark-on-surface">APPLE PAY</span>
+            <span data-design-text-token="label-sm" class="px-3.5 py-1.5 rounded-md bg-dark-surface-container-high border border-white/15 text-label-sm text-dark-on-surface">PAYPAL</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-white/15 pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md px-2">
+        <p data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface/80">© 2026 ZYVEN AUDIO INC. All rights reserved.</p>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="../zyven-support/ZyvenSupport.html" data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface/85 hover:text-dark-primary transition-colors">Privacy Policy</a>
+          <a href="../zyven-support/ZyvenSupport.html" data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface/85 hover:text-dark-primary transition-colors">Terms of Sale</a>
+          <a href="../zyven-support/ZyvenSupport.html" data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface/85 hover:text-dark-primary transition-colors">Warranty</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Login / Register Modal -->
+  <div id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title" hidden class="fixed inset-0 z-50 flex items-center justify-center p-gutter-lg bg-dark-surface-container-lowest/80 backdrop-blur-md">
+    <div class="w-full max-w-md rounded-xl glass-panel p-gutter-xl flex flex-col gap-gutter-lg relative">
+      <button id="auth-close-btn" type="button" aria-label="Close login modal" class="absolute top-4 right-4 w-10 h-10 rounded-xl bg-dark-surface-container-high border border-white/15 text-dark-on-surface flex items-center justify-center">
+        <span class="material-symbols-outlined" aria-hidden="true">close</span>
+      </button>
+
+      <div class="flex flex-col gap-gutter-xs pr-10">
+        <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">ZYVEN Account</span>
+        <h3 id="auth-modal-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Sign in or Create Account</h3>
+      </div>
+
+      <div class="grid grid-cols-2 gap-gutter-xs p-1 rounded-xl bg-dark-surface-container-lowest/70 border border-white/10" role="tablist">
+        <button id="auth-tab-login" type="button" role="tab" aria-selected="true" class="py-2 rounded-lg bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors">
+          <span data-design-text-token="label-lg">Login</span>
+        </button>
+        <button id="auth-tab-register" type="button" role="tab" aria-selected="false" class="py-2 rounded-lg text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg transition-colors">
+          <span data-design-text-token="label-lg">Register</span>
+        </button>
+      </div>
+
+      <form id="auth-form" class="flex flex-col gap-gutter-md" novalidate>
+        <div class="flex flex-col gap-1">
+          <label for="auth-mobile" data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface">Mobile Number <span class="text-dark-primary">*</span></label>
+          <input id="auth-mobile" type="tel" required placeholder="0912 345 6789" class="w-full px-4 py-3 rounded-xl bg-dark-surface-container-high/80 border border-white/15 text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <label for="auth-password" data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface">Password <span class="text-dark-primary">*</span></label>
+          <input id="auth-password" type="password" required placeholder="••••••••" class="w-full px-4 py-3 rounded-xl bg-dark-surface-container-high/80 border border-white/15 text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+        </div>
+
+        <div id="auth-register-fields" hidden class="flex flex-col gap-gutter-sm pt-gutter-xs border-t border-white/10">
+          <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant uppercase">Optional Profile Details</span>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+            <input id="auth-first-name" type="text" placeholder="First Name (Optional)" aria-label="First Name (Optional)" class="w-full px-4 py-2.5 rounded-xl bg-dark-surface-container-high/80 border border-white/15 text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <input id="auth-last-name" type="text" placeholder="Last Name (Optional)" aria-label="Last Name (Optional)" class="w-full px-4 py-2.5 rounded-xl bg-dark-surface-container-high/80 border border-white/15 text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+            <input id="auth-city" type="text" placeholder="City (Optional)" aria-label="City (Optional)" class="w-full px-4 py-2.5 rounded-xl bg-dark-surface-container-high/80 border border-white/15 text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <input id="auth-province" type="text" placeholder="Province (Optional)" aria-label="Province (Optional)" class="w-full px-4 py-2.5 rounded-xl bg-dark-surface-container-high/80 border border-white/15 text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+          </div>
+        </div>
+
+        <p id="auth-feedback" data-design-text-token="label-sm" class="text-label-sm text-dark-primary" hidden></p>
+
+        <button id="auth-submit-btn" type="submit" class="w-full py-3.5 rounded-xl bg-dark-primary text-dark-on-primary font-label text-label-lg hover:opacity-95 transition-opacity">
+          <span id="auth-submit-label" data-design-text-token="label-lg">Sign In</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Slide-Over Cart Drawer -->
+  <aside id="cart-drawer" role="dialog" aria-modal="true" aria-label="Shopping cart" hidden class="fixed inset-0 z-50 flex justify-end">
+    <div id="cart-backdrop" class="fixed inset-0 bg-dark-surface-container-lowest/75 backdrop-blur-sm"></div>
+    <div class="relative z-10 w-full max-w-md bg-dark-surface-container-low border-l border-dark-outline-variant p-gutter-xl flex flex-col justify-between gap-gutter-md min-h-screen overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-dark-outline-variant/40 pb-gutter-md">
+        <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Your Bag</h3>
+        <button id="close-cart-btn" type="button" aria-label="Close cart" class="w-10 h-10 rounded-xl bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface flex items-center justify-center">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="cart-items-list" class="flex-1 flex flex-col gap-gutter-md overflow-y-auto"></div>
+      <div class="border-t border-dark-outline-variant/40 pt-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Subtotal</span>
+          <span id="cart-subtotal" data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface tabular-nums">$349</span>
+        </div>
+        <a href="../zyven-checkout/ZyvenCheckout.html" class="w-full py-4 rounded-xl bg-dark-primary text-dark-on-primary font-label text-label-lg text-center hover:opacity-95 transition-opacity">
+          <span data-design-text-token="label-lg">Proceed to Checkout</span>
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <script data-stitch-original-script="93bf39d4b9d1fdd3===../../images/soniq_one.jpg">
+    (function () {
+      const cart = [{ name: 'ZYVEN ONE', price: 349, img: 'https://lh3.googleusercontent.com/aida/ALJJyrB_vDSXTUxOyoqvbvCVrNpbMHqbjtNnV7JJouphlgpgoyYQGxapJYAv4lNk37HdljJaWHWtP6Cmc-Bhv3WCZEfjPuVTpfYTZsA9pWm_l57766aRqrYY6B6ebKFhcr0IgCZvRZz-Y4RnjV2pb2O-5j6jEtku1vGqbpuXjXviK1VkBU0AU0nguhwDE8wjDuXvBAEBavf19bDz_xs4SDAfB0m_KdU8dhD_iWejlRPbnrJ2E17DJA', color: 'Graphite', qty: 1 }];
+      const cartDrawer = document.getElementById('cart-drawer');
+      const openCartBtn = document.getElementById('open-cart-btn');
+      const closeCartBtn = document.getElementById('close-cart-btn');
+      const cartBackdrop = document.getElementById('cart-backdrop');
+      const cartList = document.getElementById('cart-items-list');
+      const cartSubtotal = document.getElementById('cart-subtotal');
+      const navCount = document.getElementById('nav-cart-count');
+
+      function renderCart() {
+        const totalQty = cart.reduce(function (s, i) { return s + i.qty; }, 0);
+        const totalAmt = cart.reduce(function (s, i) { return s + i.price * i.qty; }, 0);
+        if (navCount) navCount.textContent = String(totalQty);
+        if (cartSubtotal) cartSubtotal.textContent = '$' + totalAmt;
+        if (!cartList) return;
+        cartList.innerHTML = '';
+        cart.forEach(function (item, idx) {
+          const row = document.createElement('div');
+          row.className = 'flex items-center justify-between gap-gutter-sm p-gutter-md rounded-lg glass-panel';
+          row.innerHTML = '<div class="flex items-center gap-gutter-md min-w-0"><img src="' + item.img + '" alt="' + item.name + '" class="w-14 h-14 rounded-sm object-cover"><div class="flex flex-col min-w-0"><span class="font-label text-label-lg text-dark-on-surface truncate">' + item.name + '</span><span class="text-label-sm text-dark-on-surface-variant">' + item.color + ' · $' + item.price + '</span></div></div><span class="text-label-sm tabular-nums text-dark-primary">×' + item.qty + '</span>';
+          cartList.appendChild(row);
+        });
+      }
+
+      document.querySelectorAll('.catalog-card').forEach(function (card) {
+        const swatches = card.querySelectorAll('.color-swatch');
+        const colorText = card.querySelector('.selected-color-text');
+        swatches.forEach(function (sw) {
+          sw.addEventListener('click', function () {
+            if (colorText) colorText.textContent = sw.getAttribute('data-color');
+            swatches.forEach(function (o) {
+              const a = o === sw;
+              o.classList.toggle('ring-2', a);
+              o.classList.toggle('ring-dark-primary', a);
+              o.classList.toggle('ring-offset-2', a);
+              o.classList.toggle('ring-offset-dark-surface-container-low', a);
+            });
+          });
+        });
+      });
+
+      document.querySelectorAll('[data-add-item]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const card = btn.closest('.catalog-card');
+          const c = card ? card.querySelector('.selected-color-text').textContent : 'Graphite';
+          const name = btn.getAttribute('data-add-item');
+          const price = Number(btn.getAttribute('data-price'));
+          const img = btn.getAttribute('data-img');
+          const ex = cart.find(function (x) { return x.name === name && x.color === c; });
+          if (ex) ex.qty += 1; else cart.push({ name: name, price: price, img: img, color: c, qty: 1 });
+          renderCart();
+          if (cartDrawer) cartDrawer.hidden = false;
+        });
+      });
+
+      // Category Filter + Search + Sort
+      const pills = document.querySelectorAll('.cat-pill');
+      const cards = Array.from(document.querySelectorAll('.catalog-card'));
+      const searchInput = document.getElementById('catalog-search');
+      const sortSelect = document.getElementById('catalog-sort');
+      const grid = document.getElementById('catalog-grid');
+      let activeCat = 'all';
+
+      function applyFilters() {
+        const q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+        cards.forEach(function (c) {
+          const catMatch = activeCat === 'all' || c.getAttribute('data-cat') === activeCat;
+          const nameMatch = !q || c.getAttribute('data-name').toLowerCase().includes(q);
+          c.hidden = !(catMatch && nameMatch);
+        });
+      }
+
+      pills.forEach(function (p) {
+        p.addEventListener('click', function () {
+          activeCat = p.getAttribute('data-filter');
+          pills.forEach(function (o) {
+            const act = o === p;
+            o.classList.toggle('bg-dark-primary', act);
+            o.classList.toggle('text-dark-on-primary', act);
+            o.classList.toggle('glass-panel', !act);
+            o.classList.toggle('text-dark-on-surface-variant', !act);
+          });
+          applyFilters();
+        });
+      });
+
+      if (searchInput) searchInput.addEventListener('input', applyFilters);
+      if (sortSelect && grid) {
+        sortSelect.addEventListener('change', function () {
+          const mode = sortSelect.value;
+          const sorted = cards.slice().sort(function (a, b) {
+            const pa = Number(a.getAttribute('data-price'));
+            const pb = Number(b.getAttribute('data-price'));
+            if (mode === 'price-asc') return pa - pb;
+            if (mode === 'price-desc') return pb - pa;
+            return 0;
+          });
+          sorted.forEach(function (el) { grid.appendChild(el); });
+        });
+      }
+
+      if (openCartBtn && cartDrawer) openCartBtn.addEventListener('click', function () { renderCart(); cartDrawer.hidden = false; });
+      if (closeCartBtn && cartDrawer) closeCartBtn.addEventListener('click', function () { cartDrawer.hidden = true; });
+      if (cartBackdrop && cartDrawer) cartBackdrop.addEventListener('click', function () { cartDrawer.hidden = true; });
+      renderCart();
+
+      // 3D Perspective Tilt & Click Navigation on Catalog Cards
+      cards.forEach(function (card) {
+        card.addEventListener('mousemove', function (e) {
+          const rect = card.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+          card.style.transform = 'perspective(900px) rotateY(' + (x * 7).toFixed(2) + 'deg) rotateX(' + (-y * 7).toFixed(2) + 'deg) translateY(-4px)';
+        });
+        card.addEventListener('mouseleave', function () {
+          card.style.transform = '';
+        });
+        card.addEventListener('click', function (e) {
+          if (e.target.closest('.color-swatch')) return;
+          const href = card.getAttribute('data-href');
+          if (href) window.location.href = href;
+        });
+      });
+
+      // Login / Register Modal
+      const authModal = document.getElementById('auth-modal');
+      const openAuthBtn = document.getElementById('open-auth-btn');
+      const authCloseBtn = document.getElementById('auth-close-btn');
+      const authTabLogin = document.getElementById('auth-tab-login');
+      const authTabRegister = document.getElementById('auth-tab-register');
+      const authRegisterFields = document.getElementById('auth-register-fields');
+      const authSubmitLabel = document.getElementById('auth-submit-label');
+      const authForm = document.getElementById('auth-form');
+      const authFeedback = document.getElementById('auth-feedback');
+      const navAuthLabel = document.getElementById('nav-auth-label');
+      let authMode = 'login';
+
+      function setAuthMode(mode) {
+        authMode = mode;
+        const isReg = mode === 'register';
+        if (authRegisterFields) authRegisterFields.hidden = !isReg;
+        if (authSubmitLabel) authSubmitLabel.textContent = isReg ? 'Create Account' : 'Sign In';
+        if (authTabLogin) {
+          authTabLogin.setAttribute('aria-selected', String(!isReg));
+          authTabLogin.classList.toggle('bg-dark-primary', !isReg);
+          authTabLogin.classList.toggle('text-dark-on-primary', !isReg);
+          authTabLogin.classList.toggle('text-dark-on-surface-variant', isReg);
+        }
+        if (authTabRegister) {
+          authTabRegister.setAttribute('aria-selected', String(isReg));
+          authTabRegister.classList.toggle('bg-dark-primary', isReg);
+          authTabRegister.classList.toggle('text-dark-on-primary', isReg);
+          authTabRegister.classList.toggle('text-dark-on-surface-variant', !isReg);
+        }
+        if (authFeedback) authFeedback.hidden = true;
+      }
+
+      if (openAuthBtn && authModal) openAuthBtn.addEventListener('click', function () { authModal.hidden = false; });
+      if (authCloseBtn && authModal) authCloseBtn.addEventListener('click', function () { authModal.hidden = true; });
+      if (authModal) authModal.addEventListener('click', function (e) { if (e.target === authModal) authModal.hidden = true; });
+      if (authTabLogin) authTabLogin.addEventListener('click', function () { setAuthMode('login'); });
+      if (authTabRegister) authTabRegister.addEventListener('click', function () { setAuthMode('register'); });
+
+      if (authForm) {
+        authForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const mobile = ((document.getElementById('auth-mobile') || {}).value || '').trim();
+          const pass = ((document.getElementById('auth-password') || {}).value || '').trim();
+          if (!mobile || !pass) {
+            if (authFeedback) {
+              authFeedback.textContent = 'Mobile number and password are required.';
+              authFeedback.hidden = false;
+            }
+            return;
+          }
+          const firstName = ((document.getElementById('auth-first-name') || {}).value || '').trim();
+          if (navAuthLabel) navAuthLabel.textContent = firstName || mobile.slice(-4);
+          if (authFeedback) {
+            authFeedback.textContent = authMode === 'register'
+              ? 'Account created for ' + mobile + '.'
+              : 'Signed in as ' + mobile + '.';
+            authFeedback.hidden = false;
+          }
+          setTimeout(function () { if (authModal) authModal.hidden = true; }, 650);
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

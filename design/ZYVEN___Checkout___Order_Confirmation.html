@@ -1,0 +1,376 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZYVEN — Secure Checkout</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="434a57e0c2da8037===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'finish-obsidian': '#111318',
+        'finish-silver': '#D8DCE6',
+        'finish-electric': '#2563EB',
+        'finish-titanium': '#525866',
+        'light-primary': '#1D4ED8',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#475569',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#F8FAFC',
+        'light-on-surface': '#0F172A',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'dark-primary': '#60A5FA',
+        'dark-on-primary': '#061539',
+        'dark-primary-container': '#1E3A8A',
+        'dark-on-primary-container': '#DBEAFE',
+        'dark-secondary': '#94A3B8',
+        'dark-on-secondary': '#0F172A',
+        'dark-tertiary': '#38BDF8',
+        'dark-on-tertiary': '#082F49',
+        'dark-error': '#F87171',
+        'dark-on-error': '#450A0A',
+        'dark-background': '#0A0B0E',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0A0B0E',
+        'dark-surface-container-lowest': '#07080A',
+        'dark-surface-container-low': '#111318',
+        'dark-surface-container': '#161922',
+        'dark-surface-container-high': '#1E222D',
+        'dark-surface-container-highest': '#272C3A',
+        'dark-on-surface': '#F1F5F9',
+        'dark-on-surface-variant': '#94A3B8',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#2E3445',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '64px',
+        'section': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.75px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '350ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    html, body { font-family: 'Poppins', sans-serif; }
+    .material-symbols-outlined {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .glass-panel {
+      background: rgba(22, 25, 34, 0.48);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 16px 40px rgba(0, 0, 0, 0.35);
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary overflow-x-hidden">
+
+  <!-- Contextual Task Flow Checkout Header -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-dark-surface/70 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <a href="../zyven-shop/ZyvenShop.html" class="inline-flex items-center gap-gutter-xs text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Back to Shop</span>
+      </a>
+
+      <a href="../soniq/SoniqLanding.html" class="flex items-center gap-gutter-sm">
+        <span class="w-2.5 h-2.5 rounded-full bg-dark-primary"></span>
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg tracking-tight text-dark-on-surface">ZYVEN</span>
+      </a>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" aria-label="User profile: golnaz moradabadi" class="inline-flex items-center gap-gutter-xs px-4 py-2 rounded-xl glass-panel text-dark-on-surface hover:bg-dark-surface-container-highest/70 transition-colors">
+          <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">account_circle</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap">golnaz moradabadi</span>
+        </button>
+        <div class="hidden sm:flex items-center gap-gutter-xs text-dark-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">lock</span>
+          <span data-design-text-token="label-sm" class="text-label-sm uppercase">256-Bit SSL Checkout</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="min-h-screen py-section-sm px-gutter-lg">
+    <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+      <!-- Checkout Stepper -->
+      <div class="grid grid-cols-3 gap-gutter-md max-w-2xl">
+        <div class="flex flex-col gap-1">
+          <div class="h-1.5 rounded-full bg-dark-primary"></div>
+          <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">1. Shipping</span>
+        </div>
+        <div class="flex flex-col gap-1">
+          <div id="step-bar-2" class="h-1.5 rounded-full bg-dark-primary"></div>
+          <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">2. Payment</span>
+        </div>
+        <div class="flex flex-col gap-1">
+          <div id="step-bar-3" class="h-1.5 rounded-full bg-dark-outline-variant"></div>
+          <span id="step-lbl-3" data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant uppercase">3. Confirmation</span>
+        </div>
+      </div>
+
+      <!-- Checkout Grid -->
+      <div id="checkout-form-grid" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left: Shipping & Payment Form -->
+        <form id="full-checkout-form" class="lg:col-span-7 flex flex-col gap-gutter-lg" novalidate>
+          <!-- Contact & Shipping -->
+          <div class="rounded-xl glass-panel p-gutter-xl flex flex-col gap-gutter-md">
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Contact &amp; Shipping Address</h1>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <input id="chk-name" type="text" required placeholder="Full Name" aria-label="Full Name" class="px-4 py-3 rounded-xl bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+              <input id="chk-email" type="email" required placeholder="Email Address" aria-label="Email Address" class="px-4 py-3 rounded-xl bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            </div>
+            <input id="chk-address" type="text" required placeholder="Street Address &amp; Apartment" aria-label="Street Address" class="px-4 py-3 rounded-xl bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+              <input id="chk-city" type="text" required placeholder="City" aria-label="City" class="px-4 py-3 rounded-xl bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+              <input id="chk-country" type="text" required placeholder="Country" aria-label="Country" class="px-4 py-3 rounded-xl bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+              <input id="chk-zip" type="text" required placeholder="Postal Code" aria-label="Postal Code" class="px-4 py-3 rounded-xl bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            </div>
+          </div>
+
+          <!-- Delivery Method -->
+          <div class="rounded-xl glass-panel p-gutter-xl flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Delivery Method</h2>
+            <label class="flex items-center justify-between p-gutter-md rounded-lg bg-dark-surface-container border border-dark-primary/70 cursor-pointer">
+              <span class="flex items-center gap-gutter-sm">
+                <input type="radio" name="ship" value="0" checked class="accent-dark-primary">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Express Air Courier (2-Day Worldwide)</span>
+              </span>
+              <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">FREE</span>
+            </label>
+            <label class="flex items-center justify-between p-gutter-md rounded-lg bg-dark-surface-container border border-dark-outline-variant/60 cursor-pointer">
+              <span class="flex items-center gap-gutter-sm">
+                <input type="radio" name="ship" value="18" class="accent-dark-primary">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Priority Studio Dispatch (Next-Day)</span>
+              </span>
+              <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface tabular-nums">$18</span>
+            </label>
+          </div>
+
+          <!-- Payment Method -->
+          <div class="rounded-xl glass-panel p-gutter-xl flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Payment Method</h2>
+            <div class="grid grid-cols-3 gap-gutter-sm">
+              <button type="button" data-pay="card" class="pay-tab py-3 px-4 rounded-xl bg-dark-surface-container-high border border-dark-primary text-dark-on-surface">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Card</span>
+              </button>
+              <button type="button" data-pay="apple" class="pay-tab py-3 px-4 rounded-xl bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Apple Pay</span>
+              </button>
+              <button type="button" data-pay="paypal" class="pay-tab py-3 px-4 rounded-xl bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">PayPal</span>
+              </button>
+            </div>
+            <div id="card-box" class="flex flex-col gap-gutter-sm">
+              <input type="text" placeholder="Card Number (•••• •••• •••• 4242)" aria-label="Card Number" class="px-4 py-3 rounded-xl bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+              <div class="grid grid-cols-2 gap-gutter-sm">
+                <input type="text" placeholder="MM / YY" aria-label="Expiration" class="px-4 py-3 rounded-xl bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                <input type="text" placeholder="CVC" aria-label="Security Code" class="px-4 py-3 rounded-xl bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+              </div>
+            </div>
+            <p id="chk-err" data-design-text-token="label-sm" class="text-label-sm text-dark-tertiary" hidden>Please fill in your name, email, and street address to complete your order.</p>
+            <button type="submit" class="w-full py-4 rounded-xl bg-dark-primary text-dark-on-primary font-label text-label-lg hover:opacity-95 transition-opacity">
+              <span id="pay-btn-label" data-design-text-token="label-lg">Complete Order — $349</span>
+            </button>
+          </div>
+        </form>
+
+        <!-- Right: Order Summary -->
+        <aside class="lg:col-span-5 rounded-xl glass-panel p-gutter-xl flex flex-col gap-gutter-lg">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Order Summary</h2>
+
+          <div class="flex items-center justify-between gap-gutter-md p-gutter-md rounded-lg bg-dark-surface-container border border-white/10">
+            <div class="flex items-center gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_vDSXTUxOyoqvbvCVrNpbMHqbjtNnV7JJouphlgpgoyYQGxapJYAv4lNk37HdljJaWHWtP6Cmc-Bhv3WCZEfjPuVTpfYTZsA9pWm_l57766aRqrYY6B6ebKFhcr0IgCZvRZz-Y4RnjV2pb2O-5j6jEtku1vGqbpuXjXviK1VkBU0AU0nguhwDE8wjDuXvBAEBavf19bDz_xs4SDAfB0m_KdU8dhD_iWejlRPbnrJ2E17DJA" alt="ZYVEN ONE" class="w-16 h-16 rounded-sm object-cover bg-dark-surface-container-lowest" data-stitch-original-src="93bf39d4b9d1fdd3===../../images/soniq_one.jpg">
+              <div class="flex flex-col">
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">ZYVEN ONE</span>
+                <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant">Graphite · Qty 1</span>
+              </div>
+            </div>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface tabular-nums">$349</span>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm">
+            <input id="promo-code" type="text" placeholder="Promo code (try ZYVEN10)" aria-label="Promo code" class="flex-1 px-4 py-2.5 rounded-xl bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <button id="promo-apply" type="button" class="px-5 py-2.5 rounded-xl glass-panel text-dark-on-surface hover:bg-dark-surface-container-highest/70">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Apply</span>
+            </button>
+          </div>
+          <p id="promo-msg" data-design-text-token="label-sm" class="text-label-sm text-dark-primary" hidden>ZYVEN10 applied — 10% studio discount active.</p>
+
+          <div class="flex flex-col gap-gutter-sm border-t border-white/10 pt-gutter-md">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="body-md" class="text-body-md text-dark-on-surface-variant">Subtotal</span>
+              <span class="text-body-md text-dark-on-surface tabular-nums">$349</span>
+            </div>
+            <div id="disc-row" class="flex items-center justify-between" hidden>
+              <span data-design-text-token="body-md" class="text-body-md text-dark-on-surface-variant">Studio Discount (10%)</span>
+              <span data-design-text-token="body-md" class="text-body-md text-dark-tertiary tabular-nums">-$35</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="body-md" class="text-body-md text-dark-on-surface-variant">Shipping</span>
+              <span id="ship-val" data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">FREE</span>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-white/10">
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Total Due</span>
+              <span id="grand-total" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface tabular-nums">$349</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Order Confirmation View -->
+      <section id="order-confirmed-view" hidden class="max-w-2xl mx-auto w-full rounded-xl glass-panel p-gutter-xl flex flex-col items-center text-center gap-gutter-lg">
+        <div class="w-16 h-16 rounded-full bg-dark-primary/15 border border-dark-primary flex items-center justify-center text-dark-primary">
+          <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">check_circle</span>
+        </div>
+        <span id="conf-id" data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">ORDER #ZYV-84920</span>
+        <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-dark-on-surface">Sound awaits.</h2>
+        <p id="conf-msg" data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant text-pretty">
+          Your ZYVEN ONE order is confirmed and queued for studio dispatch.
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-gutter-md pt-gutter-sm">
+          <a href="../zyven-support/ZyvenSupport.html" class="px-8 py-4 rounded-xl bg-dark-primary text-dark-on-primary font-label text-label-lg">
+            <span data-design-text-token="label-lg">Track Order</span>
+          </a>
+          <a href="../zyven-shop/ZyvenShop.html" class="px-8 py-4 rounded-xl glass-panel text-dark-on-surface font-label text-label-lg">
+            <span data-design-text-token="label-lg">Continue Shopping</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      let discount = 0;
+      let ship = 0;
+      const base = 349;
+      const grandTotalEl = document.getElementById('grand-total');
+      const payBtnLbl = document.getElementById('pay-btn-label');
+      const shipValEl = document.getElementById('ship-val');
+
+      function updateTotal() {
+        const total = base - discount + ship;
+        if (grandTotalEl) grandTotalEl.textContent = '$' + total;
+        if (payBtnLbl) payBtnLbl.textContent = 'Complete Order — $' + total;
+        if (shipValEl) shipValEl.textContent = ship === 0 ? 'FREE' : '$' + ship;
+      }
+
+      document.querySelectorAll('input[name="ship"]').forEach(function (r) {
+        r.addEventListener('change', function () {
+          ship = Number(r.value || 0);
+          updateTotal();
+        });
+      });
+
+      document.querySelectorAll('.pay-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const isCard = tab.getAttribute('data-pay') === 'card';
+          document.getElementById('card-box').hidden = !isCard;
+          document.querySelectorAll('.pay-tab').forEach(function (o) {
+            const act = o === tab;
+            o.classList.toggle('bg-dark-surface-container-high', act);
+            o.classList.toggle('border-dark-primary', act);
+            o.classList.toggle('text-dark-on-surface', act);
+            o.classList.toggle('bg-dark-surface-container', !act);
+            o.classList.toggle('border-dark-outline-variant', !act);
+            o.classList.toggle('text-dark-on-surface-variant', !act);
+          });
+        });
+      });
+
+      document.getElementById('promo-apply').addEventListener('click', function () {
+        const code = document.getElementById('promo-code').value.trim().toUpperCase();
+        const msg = document.getElementById('promo-msg');
+        msg.hidden = false;
+        if (code === 'ZYVEN10') {
+          discount = 35;
+          document.getElementById('disc-row').hidden = false;
+          msg.textContent = 'ZYVEN10 applied — 10% studio discount active.';
+        } else {
+          discount = 0;
+          document.getElementById('disc-row').hidden = true;
+          msg.textContent = 'Invalid code. Try ZYVEN10.';
+        }
+        updateTotal();
+      });
+
+      document.getElementById('full-checkout-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const n = document.getElementById('chk-name').value.trim();
+        const em = document.getElementById('chk-email').value.trim();
+        const addr = document.getElementById('chk-address').value.trim();
+        if (!n || !em || !addr) {
+          document.getElementById('chk-err').hidden = false;
+          return;
+        }
+        document.getElementById('checkout-form-grid').hidden = true;
+        document.getElementById('order-confirmed-view').hidden = false;
+        document.getElementById('step-bar-3').classList.replace('bg-dark-outline-variant', 'bg-dark-primary');
+        document.getElementById('step-lbl-3').classList.replace('text-dark-on-surface-variant', 'text-dark-primary');
+        document.getElementById('conf-msg').textContent = 'Confirmed for ' + n + ' ($' + (base - discount + ship) + '). Tracking sent to ' + em + '.';
+      });
+    })();
+  </script>
+
+
+</body></html>

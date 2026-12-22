@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>سفارش، پیگیری و پشتیبانی | ZYVEN</title>
+    <meta
+      name="description"
+      content="ثبت سفارش و ارسال مستقیم به تلگرام، پیگیری زنده وضعیت سفارش، درخواست گارانتی و پاسخ به پرسش‌های متداول فروشگاه ZYVEN."
+    />
+    <meta property="og:title" content="سفارش، پیگیری و پشتیبانی | ZYVEN" />
+    <meta
+      property="og:description"
+      content="تکمیل سفارش تلگرامی، کد تخفیف ZYVEN10، رهگیری سفارش و خدمات گارانتی رسمی."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0a0b0e" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <!-- Shared Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="./index.html" class="brand-link" aria-label="صفحه اصلی ZYVEN">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="ltr-inline">ZYVEN</span>
+        </a>
+
+        <nav class="nav-links" aria-label="منوی اصلی">
+          <a href="./index.html" class="nav-link">خانه</a>
+          <a href="./products.html" class="nav-link">محصولات</a>
+          <a href="./about.html" class="nav-link">مهندسی و داستان</a>
+          <a href="./contact.html" class="nav-link is-active">سفارش و پشتیبانی</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="header-pill-btn header-account-btn" data-open-auth aria-label="حساب کاربری">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+            <span data-auth-label>حساب کاربری</span>
+          </button>
+
+          <button type="button" class="header-pill-btn" data-open-cart aria-label="سبد خرید">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+              <path d="M3 6h18" />
+              <path d="M16 10a4 4 0 0 1-8 0" />
+            </svg>
+            <span>سبد خرید</span>
+            <span class="cart-badge" data-cart-count>۰</span>
+          </button>
+
+          <button type="button" id="mobile-menu-btn" class="icon-btn mobile-menu-btn" aria-label="منوی موبایل">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" class="mobile-nav" aria-label="منوی موبایل">
+        <a href="./index.html">خانه</a>
+        <a href="./products.html">محصولات</a>
+        <a href="./about.html">مهندسی و داستان</a>
+        <a href="./contact.html" class="is-active">سفارش و پشتیبانی</a>
+        <button type="button" data-open-auth><span data-auth-label>حساب کاربری</span></button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section" style="border-top: none;">
+        <div class="container">
+          <!-- Page Intro & Segmented Tabs -->
+          <div style="text-align: center; max-width: 720px; margin-inline: auto; margin-bottom: 36px;">
+            <span class="kicker">مرکز خدمات مشتریان ZYVEN</span>
+            <h1 class="display-lg" style="margin-top: 8px;">سفارش، پیگیری و پشتیبانی</h1>
+            <p class="body-lg" style="margin-top: 10px;">
+              سفارش خود را مستقیماً در تلگرام ثبت کنید، وضعیت بسته را زنده ببینید یا درخواست گارانتی
+              ثبت نمایید.
+            </p>
+          </div>
+
+          <div style="display: flex; justify-content: center; margin-bottom: 36px;">
+            <div class="segmented-tabs glass-panel" role="tablist" aria-label="بخش‌های پشتیبانی">
+              <button type="button" class="seg-tab is-active" data-contact-tab="order" role="tab" aria-selected="true">
+                ثبت سفارش و تلگرام
+              </button>
+              <button type="button" class="seg-tab" data-contact-tab="track" role="tab" aria-selected="false">
+                پیگیری سفارش
+              </button>
+              <button type="button" class="seg-tab" data-contact-tab="rma" role="tab" aria-selected="false">
+                گارانتی و مرجوعی
+              </button>
+              <button type="button" class="seg-tab" data-contact-tab="faq" role="tab" aria-selected="false">
+                پاسخ‌های سریع
+              </button>
+            </div>
+          </div>
+
+          <!-- PANEL 1: Checkout & Telegram Ordering -->
+          <div id="panel-order">
+            <div id="checkout-form-grid" class="checkout-grid">
+              <!-- Form -->
+              <form id="telegram-order-form" class="glass-panel" style="padding: 32px; border-radius: 24px; display: flex; flex-direction: column; gap: 20px;" novalidate>
+                <div>
+                  <span class="kicker">تکمیل مشخصات گیرنده</span>
+                  <h2 class="headline-md" style="margin-top: 4px;">ارسال مستقیم سفارش به تلگرام</h2>
+                </div>
+
+                <div class="form-grid-2">
+                  <div>
+                    <label for="chk-name" class="field-label">نام و نام خانوادگی *</label>
+                    <input type="text" id="chk-name" class="field-input" placeholder="مثال: علی رضایی" required />
+                  </div>
+                  <div>
+                    <label for="chk-phone" class="field-label">شماره تماس / تلگرام *</label>
+                    <input type="tel" id="chk-phone" class="field-input ltr-inline" placeholder="09120000000" required />
+                  </div>
+                </div>
+
+                <div class="form-grid-2">
+                  <div>
+                    <label for="chk-city" class="field-label">شهر</label>
+                    <input type="text" id="chk-city" class="field-input" placeholder="تهران" />
+                  </div>
+                  <div>
+                    <label for="chk-zip" class="field-label">کد پستی (اختیاری)</label>
+                    <input type="text" id="chk-zip" class="field-input ltr-inline" placeholder="1234567890" />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="chk-address" class="field-label">نشانی دقیق پستی *</label>
+                  <textarea id="chk-address" class="field-textarea" placeholder="خیابان، کوچه، پلاک، واحد" required></textarea>
+                </div>
+
+                <div>
+                  <label for="chk-note" class="field-label">توضیحات سفارش (اختیاری)</label>
+                  <input type="text" id="chk-note" class="field-input" placeholder="زمان مناسب تحویل یا پیام هدیه" />
+                </div>
+
+                <div style="display: flex; flex-direction: column; gap: 10px;">
+                  <span class="field-label">شیوه ارسال</span>
+                  <label class="radio-card is-active">
+                    <span style="display: flex; align-items: center;">
+                      <input type="radio" name="chk-ship" value="0" checked />
+                      <span>ارسال اکسپرس استاندارد (۲ روز کاری)</span>
+                    </span>
+                    <strong class="text-primary">رایگان</strong>
+                  </label>
+                  <label class="radio-card">
+                    <span style="display: flex; align-items: center;">
+                      <input type="radio" name="chk-ship" value="180000" />
+                      <span>پیک فوری VIP (تحویل فردا)</span>
+                    </span>
+                    <strong class="tabular-nums">۱۸۰٬۰۰۰ تومان</strong>
+                  </label>
+                </div>
+
+                <p id="chk-err" class="text-sm" style="color: var(--error);" hidden>
+                  لطفاً نام، شماره تماس و نشانی دقیق پستی را کامل وارد کنید.
+                </p>
+
+                <button type="submit" id="chk-tg-submit" class="btn btn-primary btn-lg btn-full">
+                  ثبت سفارش و ارسال به تلگرام
+                </button>
+              </form>
+
+              <!-- Order Summary -->
+              <aside class="glass-panel" style="padding: 28px; border-radius: 24px; display: flex; flex-direction: column; gap: 18px;">
+                <h2 class="headline-md">خلاصه سفارش</h2>
+                <div id="chk-summary-items" style="display: flex; flex-direction: column; gap: 12px;"></div>
+
+                <div style="display: flex; gap: 8px; border-top: 1px solid var(--border); padding-top: 16px;">
+                  <label for="chk-promo-code" class="sr-only">کد تخفیف</label>
+                  <input type="text" id="chk-promo-code" class="field-input font-mono" placeholder="کد تخفیف (ZYVEN10)" />
+                  <button type="button" id="chk-promo-btn" class="btn btn-glass btn-sm">اعمال</button>
+                </div>
+                <p id="chk-promo-msg" class="text-sm text-primary" hidden></p>
+
+                <div style="display: flex; flex-direction: column; gap: 10px; border-top: 1px solid var(--border); padding-top: 16px;">
+                  <div class="summary-line">
+                    <span class="text-muted">جمع اقلام</span>
+                    <span id="chk-subtotal" class="tabular-nums">۰ تومان</span>
+                  </div>
+                  <div id="chk-discount-row" class="summary-line text-tertiary" hidden>
+                    <span>تخفیف (۱۰٪)</span>
+                    <span id="chk-discount" class="tabular-nums">۰ تومان</span>
+                  </div>
+                  <div class="summary-line">
+                    <span class="text-muted">هزینه ارسال</span>
+                    <span id="chk-ship-val" class="text-primary">رایگان</span>
+                  </div>
+                  <div class="summary-line" style="border-top: 1px solid var(--border); padding-top: 12px;">
+                    <strong>مبلغ قابل پرداخت</strong>
+                    <strong id="chk-grand-total" class="title-lg tabular-nums text-primary">۰ تومان</strong>
+                  </div>
+                </div>
+              </aside>
+            </div>
+
+            <!-- Order Confirmed View -->
+            <div id="order-confirmed-view" class="confirm-box glass-panel" hidden>
+              <div class="confirm-icon" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+              </div>
+              <span id="conf-id" class="kicker font-mono">سفارش #ZYV-00000</span>
+              <h2 class="headline-lg">سفارش شما با موفقیت ثبت شد</h2>
+              <p id="conf-msg" class="body-lg"></p>
+              <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 8px;">
+                <a id="conf-tg-link" href="https://t.me/zyvenaudio" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+                  ارسال پیام در تلگرام
+                </a>
+                <button type="button" id="conf-copy-btn" class="btn btn-glass btn-lg">کپی متن سفارش</button>
+                <button type="button" id="conf-track-btn" class="btn btn-telegram btn-lg">پیگیری این سفارش</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- PANEL 2: Order Tracking -->
+          <div id="panel-track" hidden>
+            <div class="container-narrow" style="margin-inline: auto;">
+              <form id="track-form" class="glass-panel" style="padding: 28px; border-radius: 24px; display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 24px;">
+                <label for="track-input" class="sr-only">کد پیگیری سفارش</label>
+                <input
+                  type="text"
+                  id="track-input"
+                  class="field-input font-mono"
+                  placeholder="شماره سفارش (مثال: ZYV-84920)"
+                  style="flex: 1; min-width: 220px;"
+                />
+                <button type="submit" class="btn btn-primary">بررسی وضعیت</button>
+              </form>
+
+              <div class="glass-panel" style="padding: 32px; border-radius: 24px; display: flex; flex-direction: column; gap: 18px;">
+                <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+                  <h2 id="track-order-title" class="headline-md">سفارش #ZYV-84920</h2>
+                  <span id="track-order-eta" class="kicker">تحویل تخمینی: فردا</span>
+                </div>
+                <p id="track-order-meta" class="body-md"></p>
+                <div id="track-timeline" class="timeline-grid"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PANEL 3: Warranty & Return (RMA) -->
+          <div id="panel-rma" hidden>
+            <div class="container-narrow" style="margin-inline: auto;">
+              <form id="rma-form" class="glass-panel" style="padding: 32px; border-radius: 24px; display: flex; flex-direction: column; gap: 18px;">
+                <div>
+                  <span class="kicker">پشتیبانی ۲ ساله رسمی</span>
+                  <h2 class="headline-md" style="margin-top: 4px;">درخواست گارانتی یا مرجوعی</h2>
+                </div>
+
+                <div class="pdp-tabs">
+                  <button type="button" class="pdp-tab-btn is-active" data-rma-type="warranty">استفاده از گارانتی</button>
+                  <button type="button" class="pdp-tab-btn" data-rma-type="return">مرجوعی ۱۴ روزه</button>
+                </div>
+
+                <div class="form-grid-2">
+                  <div>
+                    <label for="rma-order" class="field-label">شماره سفارش</label>
+                    <input type="text" id="rma-order" class="field-input font-mono" placeholder="ZYV-84920" required />
+                  </div>
+                  <div>
+                    <label for="rma-email" class="field-label">ایمیل یا شماره تماس</label>
+                    <input type="text" id="rma-email" class="field-input ltr-inline" placeholder="09120000000" required />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="rma-desc" class="field-label">شرح مشکل یا دلیل مرجوعی</label>
+                  <textarea id="rma-desc" class="field-textarea" placeholder="لطفاً جزئیات را به‌صورت کوتاه بنویسید..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg" style="align-self: flex-start;">ثبت درخواست</button>
+                <p id="rma-feedback" class="body-md text-primary" hidden></p>
+              </form>
+            </div>
+          </div>
+
+          <!-- PANEL 4: FAQ Accordion -->
+          <div id="panel-faq" hidden>
+            <div class="container-narrow" style="margin-inline: auto;">
+              <div id="faq-list" class="faq-list"></div>
+            </div>
+          </div>
+
+          <!-- Contact Info Cards -->
+          <div class="contact-cards-grid reveal-up">
+            <a href="https://t.me/zyvenaudio" target="_blank" rel="noopener noreferrer" class="glass-panel" style="padding: 28px; border-radius: 20px; display: flex; flex-direction: column; gap: 8px;">
+              <span class="kicker kicker-tertiary">پاسخ‌گویی فوری</span>
+              <h3 class="title-lg">تلگرام رسمی</h3>
+              <p class="body-md ltr-inline" style="text-align: right;">@zyvenaudio</p>
+              <span class="text-sm text-primary">همه‌روزه ۹ تا ۲۲</span>
+            </a>
+
+            <div class="glass-panel" style="padding: 28px; border-radius: 20px; display: flex; flex-direction: column; gap: 8px;">
+              <span class="kicker">مکاتبه رسمی</span>
+              <h3 class="title-lg">ایمیل پشتیبانی</h3>
+              <p class="body-md ltr-inline" style="text-align: right;">support@zyvenaudio.com</p>
+              <span class="text-sm text-muted">پاسخ در کمتر از ۴ ساعت</span>
+            </div>
+
+            <div class="glass-panel" style="padding: 28px; border-radius: 20px; display: flex; flex-direction: column; gap: 8px;">
+              <span class="kicker">تماس مستقیم</span>
+              <h3 class="title-lg">تلفن امور مشتریان</h3>
+              <p class="body-md tabular-nums">۰۲۱-۹۱۰۰۴۵۲۰</p>
+              <span class="text-sm text-muted">شنبه تا پنجشنبه، ۹ تا ۱۸</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-panel glass-panel">
+          <div class="footer-col">
+            <a href="./index.html" class="brand-link">
+              <span class="brand-dot" aria-hidden="true"></span>
+              <span class="ltr-inline">ZYVEN</span>
+            </a>
+            <p class="body-md" style="max-width: 340px;">
+              مهندسی صوتی مینیمال برای شنوندگان سخت‌گیر. طراحی‌شده با آلومینیوم تراش CNC و درایورهای
+              تیتانیومی دقیق.
+            </p>
+            <form id="newsletter-form" class="newsletter-form" novalidate>
+              <label for="newsletter-email" class="sr-only">ایمیل</label>
+              <input type="email" id="newsletter-email" class="field-input" placeholder="ایمیل برای دریافت کد تخفیف" required />
+              <button type="submit" class="btn btn-primary btn-sm">عضویت</button>
+            </form>
+            <p id="newsletter-feedback" class="text-sm text-primary" hidden></p>
+          </div>
+          <div class="footer-col">
+            <span class="kicker">فروشگاه</span>
+            <a href="./products.html">همه محصولات</a>
+            <a href="./products.html?id=zyven-one#product-detail"><span class="ltr-inline">ZYVEN ONE</span></a>
+            <a href="./products.html?id=zyven-pro#product-detail"><span class="ltr-inline">ZYVEN PRO</span></a>
+            <a href="./products.html?id=zyven-air#product-detail"><span class="ltr-inline">ZYVEN AIR</span></a>
+          </div>
+          <div class="footer-col">
+            <span class="kicker">پشتیبانی</span>
+            <a href="./about.html">مهندسی و داستان</a>
+            <a href="./contact.html?tab=order">ثبت سفارش و تلگرام</a>
+            <a href="./contact.html?tab=track">پیگیری سفارش</a>
+            <a href="./contact.html?tab=rma">گارانتی و مرجوعی</a>
+            <a href="./contact.html?tab=faq">پرسش‌های متداول</a>
+          </div>
+          <div class="footer-col">
+            <span class="kicker">ارتباط مستقیم</span>
+            <a href="https://t.me/zyvenaudio" target="_blank" rel="noopener noreferrer" class="text-tertiary">
+              تلگرام: <span class="ltr-inline">@zyvenaudio</span>
+            </a>
+            <span class="text-sm text-muted">تلفن: ۰۲۱-۹۱۰۰۴۵۲۰</span>
+            <span class="text-sm text-muted ltr-inline">support@zyvenaudio.com</span>
+            <div class="pay-chips">
+              <span class="pay-chip">ارسال اکسپرس</span>
+              <span class="pay-chip">گارانتی ۲ ساله</span>
+              <span class="pay-chip">سفارش تلگرامی</span>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© ۲۰۲۵ <span class="ltr-inline">ZYVEN Audio</span>. تمامی حقوق محفوظ است.</span>
+          <div class="footer-legal">
+            <a href="./contact.html?tab=rma">شرایط گارانتی</a>
+            <a href="./contact.html?tab=faq">حریم خصوصی</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Cart Drawer -->
+    <div id="cart-drawer" class="drawer-overlay" role="dialog" aria-modal="true" aria-label="سبد خرید" hidden>
+      <div class="drawer-backdrop" data-close-cart></div>
+      <div class="drawer-panel">
+        <div class="drawer-header">
+          <h2 class="headline-md">سبد خرید</h2>
+          <button type="button" class="icon-btn" data-close-cart aria-label="بستن سبد خرید">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <div id="drawer-cart-items" class="drawer-items"></div>
+        <div style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid var(--border); padding-top: 16px;">
+          <div style="display: flex; gap: 8px;">
+            <label for="drawer-promo-input" class="sr-only">کد تخفیف</label>
+            <input type="text" id="drawer-promo-input" class="field-input font-mono" placeholder="کد تخفیف (ZYVEN10)" />
+            <button type="button" id="drawer-promo-btn" class="btn btn-glass btn-sm">اعمال</button>
+          </div>
+          <p id="drawer-promo-msg" class="text-sm text-primary" hidden></p>
+          <div id="drawer-discount-row" class="summary-line text-tertiary" hidden>
+            <span>تخفیف</span>
+            <span id="drawer-discount" class="tabular-nums">۰ تومان</span>
+          </div>
+          <div class="summary-line">
+            <span class="text-muted">مبلغ قابل پرداخت</span>
+            <strong id="drawer-subtotal" class="title-lg tabular-nums">۰ تومان</strong>
+          </div>
+          <a id="drawer-checkout-btn" href="./contact.html?tab=order" class="btn btn-primary btn-full">ادامه و تکمیل سفارش</a>
+          <button type="button" id="drawer-telegram-btn" class="btn btn-telegram btn-full">ارسال سریع سفارش در تلگرام</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Auth Modal -->
+    <div id="auth-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-label="حساب کاربری" hidden>
+      <div class="modal-card glass-panel">
+        <button type="button" class="icon-btn modal-close" data-close-auth aria-label="بستن">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+        <div>
+          <span class="kicker">عضویت در ZYVEN</span>
+          <h2 class="headline-md" style="margin-top: 4px;">ورود یا ساخت حساب</h2>
+        </div>
+        <div class="pdp-tabs">
+          <button type="button" id="auth-tab-login" class="pdp-tab-btn is-active">ورود</button>
+          <button type="button" id="auth-tab-register" class="pdp-tab-btn">ثبت‌نام</button>
+        </div>
+        <form id="auth-form" style="display: flex; flex-direction: column; gap: 12px;" novalidate>
+          <div>
+            <label for="auth-mobile" class="field-label">شماره موبایل</label>
+            <input type="tel" id="auth-mobile" class="field-input ltr-inline" placeholder="09120000000" required />
+          </div>
+          <div>
+            <label for="auth-password" class="field-label">رمز عبور</label>
+            <input type="password" id="auth-password" class="field-input" placeholder="••••••••" required />
+          </div>
+          <div id="auth-register-fields" style="display: flex; flex-direction: column; gap: 12px;" hidden>
+            <div>
+              <label for="auth-firstname" class="field-label">نام</label>
+              <input type="text" id="auth-firstname" class="field-input" placeholder="نام شما" />
+            </div>
+            <div>
+              <label for="auth-city" class="field-label">شهر</label>
+              <input type="text" id="auth-city" class="field-input" placeholder="تهران" />
+            </div>
+          </div>
+          <p id="auth-feedback" class="text-sm" style="color: var(--error);" hidden></p>
+          <button type="submit" id="auth-submit-btn" class="btn btn-primary btn-full">ورود به حساب</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Quick View Modal -->
+    <div id="quick-view-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-label="نمایش سریع محصول" hidden>
+      <div class="modal-card modal-card-wide">
+        <button type="button" id="qv-close-btn" class="icon-btn modal-close" aria-label="بستن">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+        <div id="qv-media" class="product-media" style="aspect-ratio: 1/1;"></div>
+        <div style="display: flex; flex-direction: column; justify-content: center; gap: 14px;">
+          <span id="qv-meta" class="kicker">موجود · ارسال رایگان</span>
+          <h2 id="qv-title" class="headline-lg ltr-inline">ZYVEN ONE</h2>
+          <span id="qv-price" class="title-lg tabular-nums text-primary">۱۸٬۹۰۰٬۰۰۰ تومان</span>
+          <p id="qv-desc" class="body-md"></p>
+          <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 8px;">
+            <button type="button" id="qv-add-btn" class="btn btn-primary btn-full">افزودن به سبد خرید</button>
+            <a id="qv-detail-link" href="./products.html" class="btn btn-glass btn-full">مشاهده مشخصات کامل</a>
+            <a id="qv-tg-link" href="https://t.me/zyvenaudio" target="_blank" rel="noopener noreferrer" class="btn btn-telegram btn-full">سفارش مستقیم در تلگرام</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./assets/js/data.js"></script>
+    <script src="./assets/js/app.js"></script>
+  </body>
+</html>

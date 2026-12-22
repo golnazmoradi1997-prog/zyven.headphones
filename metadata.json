@@ -1,0 +1,6 @@
+{
+  "name": "ZYVEN",
+  "description": "Precision wireless headphones and studio audio storefront with interactive 3D engineering, catalog filtering, configurator, checkout, and order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,878 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AETHER-01 — Sound. Redefined.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="434a57e0c2da8037===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'finish-obsidian': '#111318',
+        'finish-silver': '#D8DCE6',
+        'finish-electric': '#2563EB',
+        'finish-titanium': '#525866',
+        'light-primary': '#1D4ED8',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#475569',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#F8FAFC',
+        'light-on-surface': '#0F172A',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'dark-primary': '#60A5FA',
+        'dark-on-primary': '#061539',
+        'dark-primary-container': '#1E3A8A',
+        'dark-on-primary-container': '#DBEAFE',
+        'dark-secondary': '#94A3B8',
+        'dark-on-secondary': '#0F172A',
+        'dark-tertiary': '#38BDF8',
+        'dark-on-tertiary': '#082F49',
+        'dark-error': '#F87171',
+        'dark-on-error': '#450A0A',
+        'dark-background': '#0A0B0E',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0A0B0E',
+        'dark-surface-container-lowest': '#07080A',
+        'dark-surface-container-low': '#111318',
+        'dark-surface-container': '#161922',
+        'dark-surface-container-high': '#1E222D',
+        'dark-surface-container-highest': '#272C3A',
+        'dark-on-surface': '#F1F5F9',
+        'dark-on-surface-variant': '#94A3B8',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#2E3445',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '64px',
+        'section': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.75px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '350ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    @keyframes heroFloat3D {
+      0%, 100% {
+        transform: perspective(1200px) rotateY(-8deg) rotateX(3deg) translateY(0px);
+      }
+      50% {
+        transform: perspective(1200px) rotateY(8deg) rotateX(-2deg) translateY(-12px);
+      }
+    }
+
+    @keyframes floatTag {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-6px);
+      }
+    }
+
+    @keyframes heroFadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-hero-3d {
+      animation: heroFloat3D 7s ease-in-out infinite;
+      transform-style: preserve-3d;
+      transition: transform 300ms cubic-bezier(0.2, 0, 0, 1);
+    }
+
+    .animate-tag-a {
+      animation: floatTag 5.2s ease-in-out infinite;
+    }
+
+    .animate-tag-b {
+      animation: floatTag 6.4s ease-in-out 0.8s infinite;
+    }
+
+    .hero-stagger-1 { animation: heroFadeUp 650ms cubic-bezier(0.2, 0, 0, 1) 60ms both; }
+    .hero-stagger-2 { animation: heroFadeUp 700ms cubic-bezier(0.2, 0, 0, 1) 160ms both; }
+    .hero-stagger-3 { animation: heroFadeUp 700ms cubic-bezier(0.2, 0, 0, 1) 260ms both; }
+    .hero-stagger-4 { animation: heroFadeUp 700ms cubic-bezier(0.2, 0, 0, 1) 360ms both; }
+
+    .reveal-on-scroll {
+      transition: opacity 650ms cubic-bezier(0.2, 0, 0, 1), transform 650ms cubic-bezier(0.2, 0, 0, 1);
+    }
+
+    .reveal-on-scroll.reveal-pending {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+
+    .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-hero-3d,
+      .animate-tag-a,
+      .animate-tag-b,
+      .hero-stagger-1,
+      .hero-stagger-2,
+      .hero-stagger-3,
+      .hero-stagger-4 {
+        animation: none !important;
+      }
+      .reveal-on-scroll,
+      .reveal-on-scroll.reveal-pending {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+
+    .studio-radial-glow {
+      background: radial-gradient(circle at 50% 48%, rgba(175, 198, 255, 0.14) 0%, rgba(59, 89, 152, 0.06) 38%, rgba(18, 19, 23, 0) 70%);
+    }
+
+    .showcase-3d-stage {
+      perspective: 1400px;
+      cursor: grab;
+    }
+
+    .showcase-3d-stage:active {
+      cursor: grabbing;
+    }
+
+    .showcase-3d-object {
+      transition: transform 220ms cubic-bezier(0.2, 0, 0, 1), opacity 220ms ease-out;
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <!-- Sticky Minimalist Navigation -->
+  <header class="sticky top-0 z-50 border-b border-dark-outline-variant/40 bg-dark-surface/80 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <a href="#hero" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-sm">
+        <span class="w-2.5 h-2.5 rounded-full bg-dark-primary"></span>
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg tracking-tight text-dark-on-surface">AETHER</span>
+        <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant hidden sm:inline">// 01</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="#showcase" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">360° Studio</a>
+        <a href="#features" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Acoustics</a>
+        <a href="#engineering" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Engineering</a>
+        <a href="#lifestyle" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Lifestyle</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-md">
+        <button id="nav-cart-btn" type="button" aria-label="Open shopping bag" class="relative inline-flex items-center gap-gutter-sm px-4 py-2.5 rounded-xl bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface hover:bg-dark-surface-container-highest transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg hidden sm:inline">Bag</span>
+          <span id="cart-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-5 h-5 px-1.5 rounded-full bg-dark-primary text-dark-on-primary tabular-nums" hidden>
+            <span id="cart-count-text" data-design-text-token="label-sm" class="text-label-sm">0</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section id="hero" class="relative min-h-screen flex flex-col justify-between overflow-hidden bg-dark-surface px-gutter-lg pt-gutter-xl pb-section-sm">
+      <div class="absolute inset-0 studio-radial-glow pointer-events-none" aria-hidden="true"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto w-full flex-1 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center py-gutter-lg">
+        <!-- Headline & CTAs -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg text-center lg:text-left items-center lg:items-start">
+          <div class="hero-stagger-1 inline-flex items-center gap-gutter-sm px-3.5 py-1.5 rounded-full bg-dark-surface-container-low border border-dark-outline-variant/60">
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="inline-block w-2 h-2 rounded-full bg-dark-primary"></span>
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">Flagship Reference Audio</span>
+          </div>
+
+          <h1 data-design-text-token="display-xl" class="hero-stagger-2 font-display text-display-xl-mobile lg:text-display-xl text-dark-on-surface text-balance uppercase min-w-0">
+            SOUND. REDEFINED.
+          </h1>
+
+          <p data-design-text-token="body-lg" class="hero-stagger-3 font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
+            Experience sound beyond imagination.
+          </p>
+
+          <div class="hero-stagger-4 flex flex-wrap items-center justify-center lg:justify-start gap-gutter-md pt-gutter-sm">
+            <a href="#showcase" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-highest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+              <span data-design-text-token="label-lg">Explore Headphones</span>
+            </a>
+
+            <a href="#purchase" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-dark-primary text-dark-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.02] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+              <span data-design-text-token="label-lg">Buy Now</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Centerpiece 3D Floating Headphone + Floating Technical Labels -->
+        <div class="lg:col-span-7 relative flex items-center justify-center">
+          <div id="hero-3d-stage" class="relative w-full max-w-xl aspect-square flex items-center justify-center">
+            <img id="hero-headphone-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDcGecxbD3QP9AwjL_mIOGif4d_fBrOefmxgyegyHsQ51VAz-DoyPk92o0JPxKFm8js3dFX9sPSObINk6owBqvoXMGgfg0QbR27GZC4c4Ww7FtKqdGuSmuDSlzHNjkFX1nPDmVNaoWxvzKg4jBBTNfz3wApFGIVxTsEA9AVDBtaUBqlv6LkPYU8Yw-Ytm8XZA-THf4UksS7svoyQkfBWgmbAwUBGElzm_fyHdGGvL2CfZDojENR0z_scA" alt="AETHER-01 futuristic matte black wireless headphones floating in studio lighting" class="w-full h-full object-contain rounded-xl animate-hero-3d select-none" data-stitch-original-src="9277f26c9df0f5de===../../images/hero_headphone.jpg">
+
+            <!-- Floating Technical Label 1: Top Left -->
+            <div class="animate-tag-a hidden sm:flex items-center gap-gutter-sm absolute top-10 left-0 px-3.5 py-2 rounded-lg bg-dark-surface-container/80 backdrop-blur-md border border-dark-outline-variant/60">
+              <span class="w-2 h-2 rounded-full bg-dark-primary"></span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">40mm Beryllium</span>
+                <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant">Acoustic Transducer</span>
+              </div>
+            </div>
+
+            <!-- Floating Technical Label 2: Top Right -->
+            <div class="animate-tag-b hidden sm:flex items-center gap-gutter-sm absolute top-20 right-0 px-3.5 py-2 rounded-lg bg-dark-surface-container/80 backdrop-blur-md border border-dark-outline-variant/60">
+              <span class="w-2 h-2 rounded-full bg-dark-tertiary"></span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="text-label-sm text-dark-tertiary uppercase">-48dB Hybrid ANC</span>
+                <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant">8-Mic Array</span>
+              </div>
+            </div>
+
+            <!-- Floating Technical Label 3: Bottom Left -->
+            <div class="animate-tag-b hidden sm:flex items-center gap-gutter-sm absolute bottom-14 left-2 px-3.5 py-2 rounded-lg bg-dark-surface-container/80 backdrop-blur-md border border-dark-outline-variant/60">
+              <span class="w-2 h-2 rounded-full bg-dark-primary"></span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface uppercase">CNC Titanium Yoke</span>
+                <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant">Zero-Creak Hinge</span>
+              </div>
+            </div>
+
+            <!-- Floating Technical Label 4: Bottom Right -->
+            <div class="animate-tag-a hidden sm:flex items-center gap-gutter-sm absolute bottom-8 right-2 px-3.5 py-2 rounded-lg bg-dark-surface-container/80 backdrop-blur-md border border-dark-outline-variant/60">
+              <span class="w-2 h-2 rounded-full bg-dark-primary"></span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface uppercase">50H Autonomy</span>
+                <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant">Lossless USB-C</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Scroll Indicator -->
+      <div class="relative z-10 max-w-7xl mx-auto w-full flex items-center justify-between border-t border-dark-outline-variant/30 pt-gutter-md">
+        <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant uppercase">AETHER-01 // STUDIO EDITION</span>
+        <a href="#showcase" class="inline-flex items-center gap-gutter-xs text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-sm" class="text-label-sm uppercase">Scroll to inspect</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">south</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. INTERACTIVE PRODUCT SHOWCASE -->
+    <section id="showcase" class="py-section px-gutter-lg bg-dark-surface-container-low border-t border-dark-outline-variant/30">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">360° Interactive Studio</span>
+            <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-dark-on-surface text-balance">
+              Sculpted in anodized metal.
+            </h2>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant max-w-md text-pretty">
+            Scrub the azimuth dial to inspect every chamfered edge, or switch between three architectural finishes.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <!-- 3D Interactive Viewport -->
+          <div class="lg:col-span-8 relative rounded-xl bg-dark-surface-container-lowest border border-dark-outline-variant/50 p-gutter-lg lg:p-gutter-xl flex flex-col items-center justify-between gap-gutter-lg overflow-hidden">
+            <div class="w-full flex items-center justify-between gap-gutter-sm z-10">
+              <div class="inline-flex items-center gap-gutter-sm px-3 py-1 rounded-full bg-dark-surface-container border border-dark-outline-variant/50">
+                <span class="material-symbols-outlined text-body-md text-dark-primary" aria-hidden="true">360</span>
+                <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface uppercase">360° View</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <button id="auto-orbit-btn" type="button" aria-pressed="false" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-dark-surface-container border border-dark-outline-variant/60 text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">play_arrow</span>
+                  <span data-design-text-token="label-sm" class="text-label-sm uppercase">Auto-Orbit</span>
+                </button>
+                <span id="rotation-readout" data-design-text-token="label-sm" class="text-label-sm text-dark-primary tabular-nums">AZIMUTH 015°</span>
+              </div>
+            </div>
+
+            <div id="showcase-3d-stage" class="showcase-3d-stage w-full max-w-lg aspect-square flex items-center justify-center my-gutter-sm">
+              <img id="showcase-product-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDm5BJ5gB-7-kDe0c7r2sKzQM8Ht3enQzRf1V3fujuClpYXxAUYXoOz1PRUfww-X61xkILy2XvIOLua2pB-uIt81WhGPYZI1637RVP12YNNrpRNv7MEHszlEwzmdOFxJEm6ypNSBAiBX-XcygKvlD867oHNp2f__P0UeA0GsfatdPCVCLheX5fCICF-9kAuNhfvFEPkNXs-hkZUF1eq6DDAIyYcyVk6F40MOm1yU-47eM2htZK-pHKz" alt="AETHER-01 wireless headphones in Obsidian Black" class="showcase-3d-object w-full h-full object-contain rounded-lg select-none pointer-events-none" style="transform: rotateY(15deg);" data-stitch-original-src="a3d0b843d9883120===../../images/showcase_black.jpg">
+            </div>
+
+            <!-- 360-Degree Rotation Slider & Angle Presets -->
+            <div class="w-full flex flex-col gap-gutter-md z-10">
+              <div class="flex items-center gap-gutter-md">
+                <button id="rotate-left-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Rotate left 45 degrees" class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant hover:bg-dark-surface-container-highest transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">rotate_left</span>
+                </button>
+
+                <input id="rotation-slider" type="range" min="-180" max="180" value="15" aria-label="360 degree headphone rotation angle" class="w-full h-1.5 bg-dark-surface-container-highest rounded-full appearance-none cursor-pointer accent-dark-primary">
+
+                <button id="rotate-right-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Rotate right 45 degrees" class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant hover:bg-dark-surface-container-highest transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">rotate_right</span>
+                </button>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-center gap-gutter-sm">
+                <button type="button" data-angle="0" class="angle-preset px-3 py-1 rounded-full bg-dark-surface-container text-dark-on-surface-variant hover:text-dark-on-surface border border-dark-outline-variant/50 text-label-sm transition-colors duration-state-change">0° Front</button>
+                <button type="button" data-angle="45" class="angle-preset px-3 py-1 rounded-full bg-dark-surface-container text-dark-on-surface-variant hover:text-dark-on-surface border border-dark-outline-variant/50 text-label-sm transition-colors duration-state-change">45° Profile</button>
+                <button type="button" data-angle="90" class="angle-preset px-3 py-1 rounded-full bg-dark-surface-container text-dark-on-surface-variant hover:text-dark-on-surface border border-dark-outline-variant/50 text-label-sm transition-colors duration-state-change">90° Side</button>
+                <button type="button" data-angle="-45" class="angle-preset px-3 py-1 rounded-full bg-dark-surface-container text-dark-on-surface-variant hover:text-dark-on-surface border border-dark-outline-variant/50 text-label-sm transition-colors duration-state-change">315° Rear</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Elegant Floating Product Info Card -->
+          <div class="lg:col-span-4">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-dark-surface-container/90 backdrop-blur-md border border-dark-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+              <header class="flex items-center justify-between gap-gutter-md border-b border-dark-outline-variant/40 pb-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">Reference Series</span>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">AETHER-01</h3>
+                </div>
+                <p data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface tabular-nums">$349</p>
+              </header>
+
+              <!-- Finish Selector -->
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">Finish</span>
+                  <span id="selected-finish-name" data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant uppercase">Black</span>
+                </div>
+
+                <div class="grid grid-cols-3 gap-gutter-sm" role="radiogroup" aria-label="Select headphone finish">
+                  <button type="button" role="radio" aria-checked="true" data-finish="Black" data-img="../../images/showcase_black.jpg" class="finish-btn flex flex-col items-center gap-gutter-xs p-gutter-sm rounded-lg bg-dark-surface-container-high border-2 border-dark-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                    <span class="w-7 h-7 rounded-full bg-finish-obsidian border border-dark-outline"></span>
+                    <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface">Black</span>
+                  </button>
+
+                  <button type="button" role="radio" aria-checked="false" data-finish="Silver" data-img="../../images/showcase_silver.jpg" class="finish-btn flex flex-col items-center gap-gutter-xs p-gutter-sm rounded-lg bg-dark-surface-container border border-dark-outline-variant hover:bg-dark-surface-container-high transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                    <span class="w-7 h-7 rounded-full bg-finish-silver border border-dark-outline"></span>
+                    <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface">Silver</span>
+                  </button>
+
+                  <button type="button" role="radio" aria-checked="false" data-finish="Midnight Blue" data-img="../../images/showcase_midnight.jpg" class="finish-btn flex flex-col items-center gap-gutter-xs p-gutter-sm rounded-lg bg-dark-surface-container border border-dark-outline-variant hover:bg-dark-surface-container-high transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                    <span class="w-7 h-7 rounded-full bg-finish-midnight border border-dark-outline"></span>
+                    <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface">Midnight</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Key Specs -->
+              <ul class="flex flex-col gap-gutter-sm py-gutter-sm border-y border-dark-outline-variant/40">
+                <li class="flex items-center justify-between">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Acoustic Driver</span>
+                  <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface">40mm Beryllium</span>
+                </li>
+                <li class="flex items-center justify-between">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Noise Cancellation</span>
+                  <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface">-48dB Adaptive</span>
+                </li>
+                <li class="flex items-center justify-between">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Battery Endurance</span>
+                  <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface tabular-nums">50 Hours</span>
+                </li>
+              </ul>
+
+              <footer>
+                <button type="button" data-add-to-cart="true" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-3 px-8 py-4 rounded-xl bg-dark-primary text-dark-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.02] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-lg">Add to Cart — $349</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FEATURES SECTION -->
+    <section id="features" class="py-section px-gutter-lg bg-dark-surface border-t border-dark-outline-variant/30">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">Acoustic Architecture</span>
+          <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-dark-on-surface text-balance">
+            Four breakthroughs in pure silence and power.
+          </h2>
+        </div>
+
+        <!-- Asymmetric Bento / Editorial Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-stretch">
+          <!-- Feature 1: Active Noise Cancellation (Wide) -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="reveal-on-scroll hover:-translate-y-1 transition-transform duration-surface-enter ease-surface-enter md:col-span-7 rounded-xl bg-dark-surface-container-low border border-dark-outline-variant/50 p-gutter-xl flex flex-col justify-between gap-gutter-xl">
+            <div class="flex items-start justify-between gap-gutter-md">
+              <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">01 // Acoustic Isolation</span>
+              <span class="material-symbols-outlined text-headline-lg text-dark-primary" aria-hidden="true">graphic_eq</span>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <p data-design-text-token="display-xl" class="font-display text-display-xl-mobile lg:text-display-xl text-dark-on-surface tabular-nums">-48 dB</p>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Active Noise Cancellation</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant max-w-prose text-pretty">
+                Eight precision beamforming microphones sample ambient frequencies 48,000 times per second, generating real-time phase-inverted silence without coloring your music.
+              </p>
+            </div>
+          </article>
+
+          <!-- Feature 2: 50-Hour Battery Life -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="reveal-on-scroll hover:-translate-y-1 transition-transform duration-surface-enter ease-surface-enter md:col-span-5 rounded-xl bg-dark-surface-container border border-dark-outline-variant/50 p-gutter-xl flex flex-col justify-between gap-gutter-xl">
+            <div class="flex items-start justify-between gap-gutter-md">
+              <span data-design-text-token="label-sm" class="text-label-sm text-dark-tertiary uppercase">02 // Endurance</span>
+              <span class="material-symbols-outlined text-headline-lg text-dark-tertiary" aria-hidden="true">bolt</span>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <p data-design-text-token="display-xl" class="font-display text-display-xl-mobile lg:text-display-xl text-dark-on-surface tabular-nums">50 HRS</p>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">50-Hour Battery Life</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                High-density dual cells power transcontinental flights with ANC engaged. A 10-minute USB-C boost delivers 6 hours of playback.
+              </p>
+            </div>
+          </article>
+
+          <!-- Feature 3: Spatial 3D Audio -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="reveal-on-scroll hover:-translate-y-1 transition-transform duration-surface-enter ease-surface-enter md:col-span-5 rounded-xl bg-dark-surface-container border border-dark-outline-variant/50 p-gutter-xl flex flex-col justify-between gap-gutter-xl">
+            <div class="flex items-start justify-between gap-gutter-md">
+              <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">03 // Immersion</span>
+              <span class="material-symbols-outlined text-headline-lg text-dark-primary" aria-hidden="true">surround_sound</span>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <p data-design-text-token="display-xl" class="font-display text-display-xl-mobile lg:text-display-xl text-dark-on-surface tabular-nums">360°</p>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Spatial 3D Audio</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Integrated 9-axis gyroscopic head tracking anchors every instrument in three-dimensional space as you move.
+              </p>
+            </div>
+          </article>
+
+          <!-- Feature 4: Ultra-Comfort Design (Wide) -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="reveal-on-scroll hover:-translate-y-1 transition-transform duration-surface-enter ease-surface-enter md:col-span-7 rounded-xl bg-dark-surface-container-low border border-dark-outline-variant/50 p-gutter-xl flex flex-col justify-between gap-gutter-xl">
+            <div class="flex items-start justify-between gap-gutter-md">
+              <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">04 // Ergonomics</span>
+              <span class="material-symbols-outlined text-headline-lg text-dark-primary" aria-hidden="true">spa</span>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <p data-design-text-token="display-xl" class="font-display text-display-xl-mobile lg:text-display-xl text-dark-on-surface tabular-nums">285 g</p>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Ultra-Comfort Design</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant max-w-prose text-pretty">
+                Breathable perforated lambskin cushions and a weight-distributing spring-steel headband vanish during all-day studio sessions.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CINEMATIC EXPERIENCE SECTION (EXPLODED VIEW) -->
+    <section id="engineering" class="py-section px-gutter-lg bg-dark-surface-container-lowest border-t border-dark-outline-variant/30">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex flex-col items-center text-center gap-gutter-md max-w-3xl mx-auto">
+          <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">Internal Architecture</span>
+          <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-dark-on-surface uppercase text-balance">
+            ENGINEERED TO FEEL EVERYTHING.
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant text-pretty">
+            Every micron inside the acoustic chamber is tuned for zero resonance—from the CNC-milled aluminum housing to the 40mm beryllium-coated diaphragm.
+          </p>
+        </div>
+
+        <!-- Exploded 3D Headphone Visual -->
+        <div class="relative rounded-xl overflow-hidden border border-dark-outline-variant/50 bg-dark-surface-container-lowest">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAIaDtJc5WWg7umGQSbpfal5ABa37osC1FUr8PIdXybNJpp0lKgsvGZ6RhEeHM4ts9tXaArd_FY77P-I04XM2r1xM48_Xz4A2se0qdZtI6iulUUtDejS5A1VQgETIAC_u2SYG3P_rF-WEYoKXMVoqXK__pHozoNoMnFhqVrx9mFMjxVoksNZsk2ioOiPpMWMkTTFKCXjI9_OUnhO8d1cHX-1drAD_KhVIyFAtMSQpeyHuj7Yv9hekR_8_S9WOQ" alt="Exploded 3D engineering view of AETHER-01 showing beryllium driver, titanium chassis, ANC array, battery, and memory foam cushions" class="w-full aspect-video object-cover" data-stitch-original-src="e60950447cd79be6===../../images/exploded_headphone.jpg">
+        </div>
+
+        <!-- Interactive Component Spec Selector -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+          <div class="rounded-lg bg-dark-surface-container-low border border-dark-outline-variant/50 p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">01 // Driver</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">40mm Beryllium</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Ultra-stiff dome delivers 4Hz–40kHz studio-grade fidelity.</p>
+          </div>
+          <div class="rounded-lg bg-dark-surface-container-low border border-dark-outline-variant/50 p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">02 // Chassis</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">CNC Titanium</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Bead-blasted aerospace alloy eliminates structural vibration.</p>
+          </div>
+          <div class="rounded-lg bg-dark-surface-container-low border border-dark-outline-variant/50 p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">03 // Silicon</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Dual A-Core DSP</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Processes adaptive EQ and hybrid ANC with sub-millisecond latency.</p>
+          </div>
+          <div class="rounded-lg bg-dark-surface-container-low border border-dark-outline-variant/50 p-gutter-lg flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">04 // Cushion</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Acoustic Seal</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Slow-rebound memory foam locks in deep sub-bass response.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LIFESTYLE SECTION -->
+    <section id="lifestyle" class="relative py-section px-gutter-lg bg-dark-surface border-t border-dark-outline-variant/30">
+      <div class="max-w-7xl mx-auto">
+        <div class="relative rounded-xl overflow-hidden border border-dark-outline-variant/50">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAIyiD4-OXkX3z5DnZE3XlDOJENlTgBMgj6-vkfUt851i97tRpejU-RXhdmM2IHRKOcO-NqAfVJ_fxwQ2vKk420rt6Gta_DFT6L9uu1vZGwLNIVqARQhOPVRSRQOx--HJeRF68ve5XaqtSpvAA5xXjnZ642Vpg9rPrjUHzwDyA6QR-21Gzo2wSCbp65cWoqFdmX2s_bcglXR0_-E_EDkS-kAAekyDRg_X-Om826DESvc-y4URbAU_pN-RVsGUNH" alt="Person wearing matte black AETHER-01 wireless headphones in a dark architectural interior" class="w-full aspect-video object-cover" data-stitch-original-src="77c77857de8362f8===../../images/lifestyle_editorial.jpg">
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-surface-container-lowest via-dark-surface-container-lowest/40 to-transparent"></div>
+          <div class="relative md:absolute md:bottom-0 md:left-0 md:right-0 p-gutter-xl flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg bg-dark-surface-container-lowest md:bg-transparent">
+            <div class="flex flex-col gap-gutter-sm max-w-xl">
+              <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">In The Field</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface text-balance">
+                Private concert hall, anywhere you stand.
+              </h2>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant max-w-sm text-pretty">
+              Designed to transition seamlessly from late-night studio mastering to transcontinental departures.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FINAL PURCHASE SECTION -->
+    <section id="purchase" class="relative py-section px-gutter-lg bg-dark-surface-container-low border-t border-dark-outline-variant/30 overflow-hidden">
+      <div class="absolute inset-0 studio-radial-glow pointer-events-none" aria-hidden="true"></div>
+
+      <div class="relative z-10 max-w-5xl mx-auto flex flex-col items-center text-center gap-gutter-xl">
+        <div class="w-full max-w-md aspect-square flex items-center justify-center">
+          <img id="purchase-product-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDcGecxbD3QP9AwjL_mIOGif4d_fBrOefmxgyegyHsQ51VAz-DoyPk92o0JPxKFm8js3dFX9sPSObINk6owBqvoXMGgfg0QbR27GZC4c4Ww7FtKqdGuSmuDSlzHNjkFX1nPDmVNaoWxvzKg4jBBTNfz3wApFGIVxTsEA9AVDBtaUBqlv6LkPYU8Yw-Ytm8XZA-THf4UksS7svoyQkfBWgmbAwUBGElzm_fyHdGGvL2CfZDojENR0z_scA" alt="AETHER-01 flagship wireless headphones" class="w-full h-full object-contain rounded-xl" data-stitch-original-src="9277f26c9df0f5de===../../images/hero_headphone.jpg">
+        </div>
+
+        <div class="flex flex-col items-center gap-gutter-md">
+          <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">AETHER-01 // READY TO SHIP</span>
+          <h2 data-design-text-token="display-xl" class="font-display text-display-xl-mobile lg:text-display-xl text-dark-on-surface uppercase text-balance">
+            YOUR WORLD. YOUR SOUND.
+          </h2>
+          <p data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface tabular-nums">
+            $349
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+            Includes machined aluminum travel case, braided USB-C lossless cable, and 2-year warranty.
+          </p>
+        </div>
+
+        <button type="button" data-add-to-cart="true" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-3 px-10 py-5 rounded-xl bg-dark-primary text-dark-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.02] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+          <span data-design-text-token="label-lg">GET YOUR HEADPHONES</span>
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Premium Footer -->
+  <footer class="bg-dark-surface-container-lowest border-t border-dark-outline-variant/40 py-gutter-xl px-gutter-lg">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="w-2 h-2 rounded-full bg-dark-primary"></span>
+        <span data-design-text-token="label-lg" class="font-headline text-label-lg text-dark-on-surface">AETHER ACOUSTICS</span>
+      </div>
+      <p data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant">
+        © 2026 AETHER ACOUSTICS LABS. ALL RIGHTS RESERVED.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Subtle Cart Confirmation Toast -->
+  <div id="cart-toast" role="status" aria-live="polite" hidden class="fixed bottom-6 right-6 z-50 flex items-center gap-gutter-md px-5 py-4 rounded-xl bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface backdrop-blur-md">
+    <span class="material-symbols-outlined text-dark-primary" aria-hidden="true">check_circle</span>
+    <div class="flex flex-col">
+      <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">Added to Bag</span>
+      <span id="cart-toast-detail" data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant">AETHER-01 (Black) — $349</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // 1. Hero 3D cursor-follow parallax
+      const heroSection = document.getElementById('hero');
+      const heroImg = document.getElementById('hero-headphone-img');
+      if (heroSection && heroImg && !prefersReducedMotion) {
+        heroSection.addEventListener('pointermove', function (e) {
+          const rect = heroSection.getBoundingClientRect();
+          const nx = ((e.clientX - rect.left) / rect.width - 0.5) * 2;
+          const ny = ((e.clientY - rect.top) / rect.height - 0.5) * 2;
+          heroImg.style.animationPlayState = 'paused';
+          heroImg.style.transform =
+            'perspective(1200px) rotateY(' + (nx * 14).toFixed(2) + 'deg) rotateX(' + (-ny * 10).toFixed(2) + 'deg) translateY(-6px)';
+        });
+        heroSection.addEventListener('pointerleave', function () {
+          heroImg.style.transform = '';
+          heroImg.style.animationPlayState = 'running';
+        });
+      }
+
+      // 2. 360 Studio: Slider, Drag-to-Rotate & Auto-Orbit
+      const slider = document.getElementById('rotation-slider');
+      const stage3d = document.getElementById('showcase-3d-stage');
+      const productImg = document.getElementById('showcase-product-img');
+      const purchaseImg = document.getElementById('purchase-product-img');
+      const readout = document.getElementById('rotation-readout');
+      const rotateLeftBtn = document.getElementById('rotate-left-btn');
+      const rotateRightBtn = document.getElementById('rotate-right-btn');
+      const autoOrbitBtn = document.getElementById('auto-orbit-btn');
+      const anglePresets = document.querySelectorAll('.angle-preset');
+      const finishBtns = document.querySelectorAll('.finish-btn');
+      const finishLabel = document.getElementById('selected-finish-name');
+      const addToCartBtns = document.querySelectorAll('[data-add-to-cart="true"]');
+      const cartBadge = document.getElementById('cart-count-badge');
+      const cartCountText = document.getElementById('cart-count-text');
+      const cartToast = document.getElementById('cart-toast');
+      const cartToastDetail = document.getElementById('cart-toast-detail');
+
+      let currentAngle = 15;
+      let currentFinish = 'Black';
+      let cartCount = 0;
+      let toastTimer = null;
+      let isAutoOrbiting = false;
+      let orbitRaf = null;
+      let isDragging = false;
+      let dragStartX = 0;
+      let dragStartAngle = 15;
+
+      function updateRotation(deg) {
+        currentAngle = Number(deg);
+        const normalized = ((Math.round(currentAngle) % 360) + 360) % 360;
+        if (productImg) {
+          productImg.style.transform = 'rotateY(' + currentAngle.toFixed(1) + 'deg)';
+        }
+        if (readout) {
+          readout.textContent = 'AZIMUTH ' + String(normalized).padStart(3, '0') + '°';
+        }
+        if (slider) {
+          const wrapped = ((((currentAngle + 180) % 360) + 360) % 360) - 180;
+          slider.value = Math.round(wrapped);
+        }
+      }
+
+      function stopAutoOrbit() {
+        isAutoOrbiting = false;
+        if (orbitRaf) cancelAnimationFrame(orbitRaf);
+        orbitRaf = null;
+        if (autoOrbitBtn) {
+          autoOrbitBtn.setAttribute('aria-pressed', 'false');
+          const icon = autoOrbitBtn.querySelector('.material-symbols-outlined');
+          if (icon) icon.textContent = 'play_arrow';
+        }
+      }
+
+      function orbitTick() {
+        if (!isAutoOrbiting) return;
+        updateRotation(currentAngle + 0.45);
+        orbitRaf = requestAnimationFrame(orbitTick);
+      }
+
+      if (autoOrbitBtn) {
+        autoOrbitBtn.addEventListener('click', function () {
+          if (isAutoOrbiting) {
+            stopAutoOrbit();
+          } else {
+            isAutoOrbiting = true;
+            autoOrbitBtn.setAttribute('aria-pressed', 'true');
+            const icon = autoOrbitBtn.querySelector('.material-symbols-outlined');
+            if (icon) icon.textContent = 'pause';
+            orbitRaf = requestAnimationFrame(orbitTick);
+          }
+        });
+      }
+
+      if (stage3d) {
+        stage3d.addEventListener('pointerdown', function (e) {
+          stopAutoOrbit();
+          isDragging = true;
+          dragStartX = e.clientX;
+          dragStartAngle = currentAngle;
+          stage3d.setPointerCapture(e.pointerId);
+        });
+        stage3d.addEventListener('pointermove', function (e) {
+          if (!isDragging) return;
+          const deltaX = e.clientX - dragStartX;
+          updateRotation(dragStartAngle + deltaX * 0.6);
+        });
+        stage3d.addEventListener('pointerup', function () {
+          isDragging = false;
+        });
+        stage3d.addEventListener('pointercancel', function () {
+          isDragging = false;
+        });
+      }
+
+      if (slider) {
+        slider.addEventListener('input', function (e) {
+          stopAutoOrbit();
+          updateRotation(e.target.value);
+        });
+      }
+
+      if (rotateLeftBtn) {
+        rotateLeftBtn.addEventListener('click', function () {
+          stopAutoOrbit();
+          updateRotation(currentAngle - 45);
+        });
+      }
+
+      if (rotateRightBtn) {
+        rotateRightBtn.addEventListener('click', function () {
+          stopAutoOrbit();
+          updateRotation(currentAngle + 45);
+        });
+      }
+
+      anglePresets.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          stopAutoOrbit();
+          updateRotation(btn.getAttribute('data-angle'));
+        });
+      });
+
+      // 3. Smooth finish cross-fade
+      finishBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          currentFinish = btn.getAttribute('data-finish');
+          const imgSrc = btn.getAttribute('data-img');
+
+          if (finishLabel) finishLabel.textContent = currentFinish;
+          if (productImg && imgSrc) {
+            productImg.style.opacity = '0.25';
+            setTimeout(function () {
+              productImg.src = imgSrc;
+              productImg.alt = 'AETHER-01 wireless headphones in ' + currentFinish;
+              productImg.style.opacity = '1';
+            }, 140);
+          }
+          if (purchaseImg && imgSrc) {
+            purchaseImg.src = imgSrc;
+          }
+
+          finishBtns.forEach(function (other) {
+            const isSelected = other === btn;
+            other.setAttribute('aria-checked', isSelected ? 'true' : 'false');
+            other.classList.toggle('border-2', isSelected);
+            other.classList.toggle('border-dark-primary', isSelected);
+            other.classList.toggle('bg-dark-surface-container-high', isSelected);
+            other.classList.toggle('border', !isSelected);
+            other.classList.toggle('border-dark-outline-variant', !isSelected);
+            other.classList.toggle('bg-dark-surface-container', !isSelected);
+          });
+        });
+      });
+
+      // 4. Add to Cart toast
+      addToCartBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          cartCount += 1;
+          if (cartCountText) cartCountText.textContent = String(cartCount);
+          if (cartBadge) cartBadge.hidden = false;
+          if (cartToastDetail) {
+            cartToastDetail.textContent = 'AETHER-01 (' + currentFinish + ') — $349';
+          }
+          if (cartToast) {
+            cartToast.hidden = false;
+            if (toastTimer) clearTimeout(toastTimer);
+            toastTimer = setTimeout(function () {
+              cartToast.hidden = true;
+            }, 3200);
+          }
+        });
+      });
+
+      // 5. Scroll-triggered reveals for elements below the fold (armed on first scroll)
+      const revealEls = document.querySelectorAll('.reveal-on-scroll');
+      if ('IntersectionObserver' in window && !prefersReducedMotion && revealEls.length) {
+        let armed = false;
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.remove('reveal-pending');
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1 });
+
+        function armReveals() {
+          if (armed) return;
+          armed = true;
+          revealEls.forEach(function (el) {
+            const rect = el.getBoundingClientRect();
+            if (rect.top > window.innerHeight * 0.95) {
+              el.classList.add('reveal-pending');
+              observer.observe(el);
+            } else {
+              el.classList.add('is-visible');
+            }
+          });
+          window.removeEventListener('scroll', armReveals);
+        }
+
+        window.addEventListener('scroll', armReveals, { passive: true });
+      }
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مهندسی و داستان | ZYVEN</title>
+    <meta
+      name="description"
+      content="کالبدشکافی تعاملی سه‌بعدی هدفون ZYVEN، فلسفه طراحی آکوستیک و استانداردهای مهندسی در سری پرچمدار بی‌سیم."
+    />
+    <meta property="og:title" content="مهندسی و داستان | ZYVEN" />
+    <meta
+      property="og:description"
+      content="با معماری داخلی هدفون‌های ZYVEN از درایور تیتانیومی تا پردازنده اختصاصی S2 آشنا شوید."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0a0b0e" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <!-- Shared Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="./index.html" class="brand-link" aria-label="صفحه اصلی ZYVEN">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="ltr-inline">ZYVEN</span>
+        </a>
+
+        <nav class="nav-links" aria-label="منوی اصلی">
+          <a href="./index.html" class="nav-link">خانه</a>
+          <a href="./products.html" class="nav-link">محصولات</a>
+          <a href="./about.html" class="nav-link is-active">مهندسی و داستان</a>
+          <a href="./contact.html" class="nav-link">سفارش و پشتیبانی</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="header-pill-btn header-account-btn" data-open-auth aria-label="حساب کاربری">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+            <span data-auth-label>حساب کاربری</span>
+          </button>
+
+          <button type="button" class="header-pill-btn" data-open-cart aria-label="سبد خرید">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+              <path d="M3 6h18" />
+              <path d="M16 10a4 4 0 0 1-8 0" />
+            </svg>
+            <span>سبد خرید</span>
+            <span class="cart-badge" data-cart-count>۰</span>
+          </button>
+
+          <button type="button" id="mobile-menu-btn" class="icon-btn mobile-menu-btn" aria-label="منوی موبایل">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" class="mobile-nav" aria-label="منوی موبایل">
+        <a href="./index.html">خانه</a>
+        <a href="./products.html">محصولات</a>
+        <a href="./about.html" class="is-active">مهندسی و داستان</a>
+        <a href="./contact.html">سفارش و پشتیبانی</a>
+        <button type="button" data-open-auth><span data-auth-label>حساب کاربری</span></button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Engineering Hero -->
+      <section class="section" style="border-top: none; position: relative; overflow: hidden;">
+        <div class="hero-glow electric-studio-glow" aria-hidden="true"></div>
+        <div class="container" style="position: relative; z-index: 2;">
+          <div style="max-width: 760px;">
+            <span class="kicker">فلسفه مهندسی و آکوستیک</span>
+            <h1 class="display-xl" style="margin-top: 10px;">
+              هر میلی‌متر،<br />برای <span class="text-primary">خلوص صدا</span> طراحی شده است.
+            </h1>
+            <p class="body-lg" style="margin-top: 16px;">
+              داستان ZYVEN از یک سوال ساده آغاز شد: چرا هدفون‌های بی‌سیم باید میان زیبایی مینیمال،
+              راحتی واقعی و دقت استودیویی یکی را انتخاب کنند؟ پاسخ ما معماری یکپارچه آلومینیوم،
+              تیتانیوم و سیلیکون اختصاصی است.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Metrics Strip -->
+      <section class="section-sm section-low">
+        <div class="container">
+          <div class="metrics-grid reveal-up">
+            <div class="metric-card glass-panel">
+              <span class="metric-number font-mono">-48 dB</span>
+              <span class="title-lg">حذف نویز هیبریدی</span>
+              <span class="text-sm text-muted">هشت میکروفون تطبیقی پیوسته</span>
+            </div>
+            <div class="metric-card glass-panel">
+              <span class="metric-number tabular-nums">۵۰ ساعت</span>
+              <span class="title-lg">پخش مداوم</span>
+              <span class="text-sm text-muted">شارژ سریع ۱۰ دقیقه‌ای برای ۶ ساعت</span>
+            </div>
+            <div class="metric-card glass-panel">
+              <span class="metric-number tabular-nums">۲۸۵ گرم</span>
+              <span class="title-lg">توزیع وزن متعادل</span>
+              <span class="text-sm text-muted">شاسی آلومینیوم آنودایزشده CNC</span>
+            </div>
+            <div class="metric-card glass-panel">
+              <span class="metric-number font-mono">40 kHz</span>
+              <span class="title-lg">پاسخ فرکانسی Hi-Res</span>
+              <span class="text-sm text-muted">شفافیت بی‌نقص در جزئیات بالا</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive 3D Exploded Assembly -->
+      <section id="exploded" class="section">
+        <div class="container">
+          <div class="section-header-row reveal-up">
+            <div>
+              <span class="kicker kicker-tertiary">مدل تعاملی سه‌بعدی</span>
+              <h2 class="display-lg" style="margin-top: 8px;">کالبدشکافی معماری داخلی</h2>
+              <p class="body-md" style="margin-top: 8px;">
+                برای چرخش مدل آن را بکشید، اسلایدر را جابه‌جا کنید یا روی هر لایه پایین کلیک نمایید.
+              </p>
+            </div>
+            <button type="button" id="toggle-explode-btn" class="btn btn-primary">
+              <span id="toggle-explode-label">مونتاژ کامل هدفون</span>
+            </button>
+          </div>
+
+          <div class="assembly-stage-wrap glass-panel reveal-up">
+            <div class="assembly-canvas-box">
+              <canvas id="assembly-canvas" aria-label="مدل تعاملی کالبدشکافی هدفون ZYVEN"></canvas>
+
+              <div class="assembly-hud">
+                <span id="assembly-status-text" class="assembly-badge glass-panel tabular-nums">مونتاژ: ۲۵٪</span>
+                <span id="assembly-active-part" class="assembly-badge glass-panel">همه لایه‌ها · برای چرخش بکشید</span>
+              </div>
+
+              <div class="assembly-scrub glass-panel">
+                <span class="text-sm text-muted">باز</span>
+                <label for="assembly-slider" class="sr-only">میزان مونتاژ لایه‌ها</label>
+                <input type="range" id="assembly-slider" min="0" max="100" value="25" />
+                <span class="text-sm text-muted">مونتاژ کامل</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="parts-grid reveal-up">
+            <button type="button" class="part-card glass-panel" data-part-focus="driver">
+              <span class="kicker">۰۱ · درایور</span>
+              <h3 class="title-lg">تیتانیومی ۴۰ میلی‌متری</h3>
+              <p class="text-sm text-muted">سیم‌پیچ مسی فوق‌سبک با اعوجاج نزدیک به صفر.</p>
+            </button>
+            <button type="button" class="part-card glass-panel" data-part-focus="cup">
+              <span class="kicker">۰۲ · بدنه</span>
+              <h3 class="title-lg">آلومینیوم تراش CNC</h3>
+              <p class="text-sm text-muted">محفظه صلب برای حذف رزونانس ناخواسته.</p>
+            </button>
+            <button type="button" class="part-card glass-panel" data-part-focus="pcb">
+              <span class="kicker">۰۳ · پردازنده</span>
+              <h3 class="title-lg">تراشه <span class="ltr-inline">ZYVEN S2</span></h3>
+              <p class="text-sm text-muted">پردازش لحظه‌ای حذف نویز و صدای فضایی.</p>
+            </button>
+            <button type="button" class="part-card glass-panel" data-part-focus="cushion">
+              <span class="kicker">۰۴ · بالشتک</span>
+              <h3 class="title-lg">مموری فوم مغناطیسی</h3>
+              <p class="text-sm text-muted">ایزولاسیون پسیو بالا و تعویض بدون ابزار.</p>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Editorial Story -->
+      <section class="section section-low">
+        <div class="container">
+          <div class="tech-split reveal-up">
+            <div class="lifestyle-card">
+              <img src="./assets/images/zyven-studio.jpg" alt="هدفون استودیویی ZYVEN STUDIO" style="aspect-ratio: 4/3; transform: none;" />
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 18px;">
+              <span class="kicker">استاندارد کالیبراسیون</span>
+              <h2 class="headline-lg">کالیبره‌شده توسط مهندسان صدا</h2>
+              <p class="body-lg">
+                پیش از آنکه هر هدفون ZYVEN بسته‌بندی شود، در اتاق آکوستیک بی‌بازتاب آزمایش شده و
+                پاسخ فرکانسی کانال چپ و راست با دقت کمتر از ±۱ دسی‌بل همسان‌سازی می‌شود.
+              </p>
+              <p class="body-md">
+                نتیجه، امضای صوتی خنثی، گرم و عمیق است که هم برای میکس حرفه‌ای و هم برای لذت بردن
+                از جزئیات ریز موسیقی در سکوت شب ایده‌آل است.
+              </p>
+              <div class="hero-actions">
+                <a href="./products.html" class="btn btn-primary">مشاهده مدل‌ها</a>
+                <a href="./contact.html" class="btn btn-glass">سفارش و مشاوره تلگرام</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-panel glass-panel">
+          <div class="footer-col">
+            <a href="./index.html" class="brand-link">
+              <span class="brand-dot" aria-hidden="true"></span>
+              <span class="ltr-inline">ZYVEN</span>
+            </a>
+            <p class="body-md" style="max-width: 340px;">
+              مهندسی صوتی مینیمال برای شنوندگان سخت‌گیر. طراحی‌شده با آلومینیوم تراش CNC و درایورهای
+              تیتانیومی دقیق.
+            </p>
+            <form id="newsletter-form" class="newsletter-form" novalidate>
+              <label for="newsletter-email" class="sr-only">ایمیل</label>
+              <input type="email" id="newsletter-email" class="field-input" placeholder="ایمیل برای دریافت کد تخفیف" required />
+              <button type="submit" class="btn btn-primary btn-sm">عضویت</button>
+            </form>
+            <p id="newsletter-feedback" class="text-sm text-primary" hidden></p>
+          </div>
+          <div class="footer-col">
+            <span class="kicker">فروشگاه</span>
+            <a href="./products.html">همه محصولات</a>
+            <a href="./products.html?id=zyven-one#product-detail"><span class="ltr-inline">ZYVEN ONE</span></a>
+            <a href="./products.html?id=zyven-pro#product-detail"><span class="ltr-inline">ZYVEN PRO</span></a>
+            <a href="./products.html?id=zyven-air#product-detail"><span class="ltr-inline">ZYVEN AIR</span></a>
+          </div>
+          <div class="footer-col">
+            <span class="kicker">پشتیبانی</span>
+            <a href="./about.html">مهندسی و داستان</a>
+            <a href="./contact.html?tab=order">ثبت سفارش و تلگرام</a>
+            <a href="./contact.html?tab=track">پیگیری سفارش</a>
+            <a href="./contact.html?tab=rma">گارانتی و مرجوعی</a>
+            <a href="./contact.html?tab=faq">پرسش‌های متداول</a>
+          </div>
+          <div class="footer-col">
+            <span class="kicker">ارتباط مستقیم</span>
+            <a href="https://t.me/zyvenaudio" target="_blank" rel="noopener noreferrer" class="text-tertiary">
+              تلگرام: <span class="ltr-inline">@zyvenaudio</span>
+            </a>
+            <span class="text-sm text-muted">تلفن: ۰۲۱-۹۱۰۰۴۵۲۰</span>
+            <span class="text-sm text-muted ltr-inline">support@zyvenaudio.com</span>
+            <div class="pay-chips">
+              <span class="pay-chip">ارسال اکسپرس</span>
+              <span class="pay-chip">گارانتی ۲ ساله</span>
+              <span class="pay-chip">سفارش تلگرامی</span>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© ۲۰۲۵ <span class="ltr-inline">ZYVEN Audio</span>. تمامی حقوق محفوظ است.</span>
+          <div class="footer-legal">
+            <a href="./contact.html?tab=rma">شرایط گارانتی</a>
+            <a href="./contact.html?tab=faq">حریم خصوصی</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Cart Drawer -->
+    <div id="cart-drawer" class="drawer-overlay" role="dialog" aria-modal="true" aria-label="سبد خرید" hidden>
+      <div class="drawer-backdrop" data-close-cart></div>
+      <div class="drawer-panel">
+        <div class="drawer-header">
+          <h2 class="headline-md">سبد خرید</h2>
+          <button type="button" class="icon-btn" data-close-cart aria-label="بستن سبد خرید">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <div id="drawer-cart-items" class="drawer-items"></div>
+        <div style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid var(--border); padding-top: 16px;">
+          <div style="display: flex; gap: 8px;">
+            <label for="drawer-promo-input" class="sr-only">کد تخفیف</label>
+            <input type="text" id="drawer-promo-input" class="field-input font-mono" placeholder="کد تخفیف (ZYVEN10)" />
+            <button type="button" id="drawer-promo-btn" class="btn btn-glass btn-sm">اعمال</button>
+          </div>
+          <p id="drawer-promo-msg" class="text-sm text-primary" hidden></p>
+          <div id="drawer-discount-row" class="summary-line text-tertiary" hidden>
+            <span>تخفیف</span>
+            <span id="drawer-discount" class="tabular-nums">۰ تومان</span>
+          </div>
+          <div class="summary-line">
+            <span class="text-muted">مبلغ قابل پرداخت</span>
+            <strong id="drawer-subtotal" class="title-lg tabular-nums">۰ تومان</strong>
+          </div>
+          <a id="drawer-checkout-btn" href="./contact.html?tab=order" class="btn btn-primary btn-full">ادامه و تکمیل سفارش</a>
+          <button type="button" id="drawer-telegram-btn" class="btn btn-telegram btn-full">ارسال سریع سفارش در تلگرام</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Auth Modal -->
+    <div id="auth-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-label="حساب کاربری" hidden>
+      <div class="modal-card glass-panel">
+        <button type="button" class="icon-btn modal-close" data-close-auth aria-label="بستن">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+        <div>
+          <span class="kicker">عضویت در ZYVEN</span>
+          <h2 class="headline-md" style="margin-top: 4px;">ورود یا ساخت حساب</h2>
+        </div>
+        <div class="pdp-tabs">
+          <button type="button" id="auth-tab-login" class="pdp-tab-btn is-active">ورود</button>
+          <button type="button" id="auth-tab-register" class="pdp-tab-btn">ثبت‌نام</button>
+        </div>
+        <form id="auth-form" style="display: flex; flex-direction: column; gap: 12px;" novalidate>
+          <div>
+            <label for="auth-mobile" class="field-label">شماره موبایل</label>
+            <input type="tel" id="auth-mobile" class="field-input ltr-inline" placeholder="09120000000" required />
+          </div>
+          <div>
+            <label for="auth-password" class="field-label">رمز عبور</label>
+            <input type="password" id="auth-password" class="field-input" placeholder="••••••••" required />
+          </div>
+          <div id="auth-register-fields" style="display: flex; flex-direction: column; gap: 12px;" hidden>
+            <div>
+              <label for="auth-firstname" class="field-label">نام</label>
+              <input type="text" id="auth-firstname" class="field-input" placeholder="نام شما" />
+            </div>
+            <div>
+              <label for="auth-city" class="field-label">شهر</label>
+              <input type="text" id="auth-city" class="field-input" placeholder="تهران" />
+            </div>
+          </div>
+          <p id="auth-feedback" class="text-sm" style="color: var(--error);" hidden></p>
+          <button type="submit" id="auth-submit-btn" class="btn btn-primary btn-full">ورود به حساب</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Quick View Modal -->
+    <div id="quick-view-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-label="نمایش سریع محصول" hidden>
+      <div class="modal-card modal-card-wide">
+        <button type="button" id="qv-close-btn" class="icon-btn modal-close" aria-label="بستن">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+        <div id="qv-media" class="product-media" style="aspect-ratio: 1/1;"></div>
+        <div style="display: flex; flex-direction: column; justify-content: center; gap: 14px;">
+          <span id="qv-meta" class="kicker">موجود · ارسال رایگان</span>
+          <h2 id="qv-title" class="headline-lg ltr-inline">ZYVEN ONE</h2>
+          <span id="qv-price" class="title-lg tabular-nums text-primary">۱۸٬۹۰۰٬۰۰۰ تومان</span>
+          <p id="qv-desc" class="body-md"></p>
+          <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 8px;">
+            <button type="button" id="qv-add-btn" class="btn btn-primary btn-full">افزودن به سبد خرید</button>
+            <a id="qv-detail-link" href="./products.html" class="btn btn-glass btn-full">مشاهده مشخصات کامل</a>
+            <a id="qv-tg-link" href="https://t.me/zyvenaudio" target="_blank" rel="noopener noreferrer" class="btn btn-telegram btn-full">سفارش مستقیم در تلگرام</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./assets/js/data.js"></script>
+    <script src="./assets/js/app.js"></script>
+    <script src="./assets/js/assembly.js"></script>
+  </body>
+</html>

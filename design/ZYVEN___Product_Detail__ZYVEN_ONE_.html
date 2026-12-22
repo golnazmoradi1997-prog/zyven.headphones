@@ -1,0 +1,530 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZYVEN ONE — Flagship Wireless Headphones</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="434a57e0c2da8037===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'finish-obsidian': '#111318',
+        'finish-silver': '#D8DCE6',
+        'finish-electric': '#2563EB',
+        'finish-titanium': '#525866',
+        'light-primary': '#1D4ED8',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#475569',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#F8FAFC',
+        'light-on-surface': '#0F172A',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'dark-primary': '#60A5FA',
+        'dark-on-primary': '#061539',
+        'dark-primary-container': '#1E3A8A',
+        'dark-on-primary-container': '#DBEAFE',
+        'dark-secondary': '#94A3B8',
+        'dark-on-secondary': '#0F172A',
+        'dark-tertiary': '#38BDF8',
+        'dark-on-tertiary': '#082F49',
+        'dark-error': '#F87171',
+        'dark-on-error': '#450A0A',
+        'dark-background': '#0A0B0E',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0A0B0E',
+        'dark-surface-container-lowest': '#07080A',
+        'dark-surface-container-low': '#111318',
+        'dark-surface-container': '#161922',
+        'dark-surface-container-high': '#1E222D',
+        'dark-surface-container-highest': '#272C3A',
+        'dark-on-surface': '#F1F5F9',
+        'dark-on-surface-variant': '#94A3B8',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#2E3445',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '64px',
+        'section': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.75px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '350ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <style>
+    html, body { font-family: 'Poppins', sans-serif; }
+    .material-symbols-outlined {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .glass-panel {
+      background: rgba(22, 25, 34, 0.56);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 16px 40px rgba(0, 0, 0, 0.35);
+    }
+    .hero-headphone-cutout {
+      mix-blend-mode: lighten;
+      -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 54%, rgba(0, 0, 0, 0.6) 70%, transparent 88%);
+      mask-image: radial-gradient(circle at 50% 50%, #000 54%, rgba(0, 0, 0, 0.6) 70%, transparent 88%);
+    }
+    .tilt-stage {
+      transition: transform 250ms ease-out;
+      transform-style: preserve-3d;
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary overflow-x-hidden">
+
+  <!-- Sticky Glassmorphic Store Header -->
+  <header class="sticky top-0 z-50 border-b border-white/15 bg-dark-surface/70 backdrop-blur-2xl">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <a href="../soniq/SoniqLanding.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-sm">
+        <span class="w-2.5 h-2.5 rounded-full bg-dark-primary"></span>
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg tracking-tight text-dark-on-surface">ZYVEN</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="../zyven-shop/ZyvenShop.html" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-primary transition-colors duration-state-change">Shop</a>
+        <a href="../soniq/SoniqLanding.html#technology" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Technology</a>
+        <a href="../soniq/SoniqLanding.html#exploded" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Engineering</a>
+        <a href="../zyven-support/ZyvenSupport.html" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Support</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="open-auth-btn" type="button" aria-label="User profile: golnaz moradabadi" class="inline-flex items-center gap-gutter-xs px-4 py-2.5 rounded-xl glass-panel text-dark-on-surface hover:bg-dark-surface-container-highest/70 transition-colors">
+          <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">account_circle</span>
+          <span id="nav-auth-label" data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap">golnaz moradabadi</span>
+        </button>
+        <a href="../zyven-checkout/ZyvenCheckout.html" aria-label="Open shopping bag" class="relative inline-flex items-center gap-gutter-sm px-4 py-2.5 rounded-xl glass-panel text-dark-on-surface hover:bg-dark-surface-container-highest/70 transition-colors">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Bag</span>
+          <span role="status" class="inline-flex items-center justify-center min-w-5 h-5 px-1.5 rounded-full bg-dark-primary text-dark-on-primary tabular-nums">
+            <span id="nav-cart-count" data-design-text-token="label-sm" class="text-label-sm">1</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="min-h-screen">
+    <!-- Breadcrumb -->
+    <div class="max-w-7xl mx-auto px-gutter-lg pt-gutter-lg flex items-center gap-gutter-sm">
+      <a href="../zyven-shop/ZyvenShop.html" data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant hover:text-dark-primary uppercase">Shop</a>
+      <span data-design-text-token="label-sm" class="text-label-sm text-dark-outline">/</span>
+      <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">ZYVEN ONE</span>
+    </div>
+
+    <!-- Product Hero & Configurator -->
+    <section class="py-gutter-xl px-gutter-lg">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left: Interactive 3D-Tilt Gallery -->
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <div id="pdp-3d-stage" class="tilt-stage relative rounded-xl glass-panel p-gutter-xl aspect-square flex items-center justify-center overflow-hidden">
+            <img id="pdp-main-img" src="https://lh3.googleusercontent.com/aida/ALJJyrB_vDSXTUxOyoqvbvCVrNpbMHqbjtNnV7JJouphlgpgoyYQGxapJYAv4lNk37HdljJaWHWtP6Cmc-Bhv3WCZEfjPuVTpfYTZsA9pWm_l57766aRqrYY6B6ebKFhcr0IgCZvRZz-Y4RnjV2pb2O-5j6jEtku1vGqbpuXjXviK1VkBU0AU0nguhwDE8wjDuXvBAEBavf19bDz_xs4SDAfB0m_KdU8dhD_iWejlRPbnrJ2E17DJA" alt="ZYVEN ONE wireless headphones" class="w-full h-full object-contain hero-headphone-cutout" data-stitch-original-src="93bf39d4b9d1fdd3===../../images/soniq_one.jpg">
+            <span data-design-text-token="label-sm" class="absolute top-4 left-4 px-3 py-1 rounded-full glass-panel text-dark-primary text-label-sm uppercase">Bestseller · In Stock</span>
+          </div>
+          <div class="grid grid-cols-4 gap-gutter-sm">
+            <button type="button" data-thumb="../../images/soniq_one.jpg" class="pdp-thumb rounded-lg glass-panel p-2 aspect-square border-2 border-dark-primary overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_vDSXTUxOyoqvbvCVrNpbMHqbjtNnV7JJouphlgpgoyYQGxapJYAv4lNk37HdljJaWHWtP6Cmc-Bhv3WCZEfjPuVTpfYTZsA9pWm_l57766aRqrYY6B6ebKFhcr0IgCZvRZz-Y4RnjV2pb2O-5j6jEtku1vGqbpuXjXviK1VkBU0AU0nguhwDE8wjDuXvBAEBavf19bDz_xs4SDAfB0m_KdU8dhD_iWejlRPbnrJ2E17DJA" alt="ZYVEN ONE Front" class="w-full h-full object-cover rounded-sm" data-stitch-original-src="93bf39d4b9d1fdd3===../../images/soniq_one.jpg">
+            </button>
+            <button type="button" data-thumb="../../images/showcase_black.jpg" class="pdp-thumb rounded-lg glass-panel p-2 aspect-square overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDm5BJ5gB-7-kDe0c7r2sKzQM8Ht3enQzRf1V3fujuClpYXxAUYXoOz1PRUfww-X61xkILy2XvIOLua2pB-uIt81WhGPYZI1637RVP12YNNrpRNv7MEHszlEwzmdOFxJEm6ypNSBAiBX-XcygKvlD867oHNp2f__P0UeA0GsfatdPCVCLheX5fCICF-9kAuNhfvFEPkNXs-hkZUF1eq6DDAIyYcyVk6F40MOm1yU-47eM2htZK-pHKz" alt="ZYVEN ONE Obsidian" class="w-full h-full object-cover rounded-sm" data-stitch-original-src="a3d0b843d9883120===../../images/showcase_black.jpg">
+            </button>
+            <button type="button" data-thumb="../../images/showcase_silver.jpg" class="pdp-thumb rounded-lg glass-panel p-2 aspect-square overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBacaD_1WK9BjTLmrffUB3pwMj2LpPmNVrsr1mkrAIKNuZV-ct19UiEeDQ1ARrie4I9DhR1FVOzomo3fPYls7Wss2N-IariYkSPftpgfXjXInntG5NZumC84Di-k_h3iv1hSR1UfgMhbLdPXQdWtS9FVX2Ie_R4Pacwn7U-lcM2wn29ToHhwmyp5At2O9A0D6eEj5j-YiA_4FmufUaqs1lq2yRjO9OhtbnpbyNE7poFYhSgJZBFLRAdihI" alt="ZYVEN ONE Silver" class="w-full h-full object-cover rounded-sm" data-stitch-original-src="b0fbf7dac31ee85c===../../images/showcase_silver.jpg">
+            </button>
+            <button type="button" data-thumb="../../images/exploded_headphone.jpg" class="pdp-thumb rounded-lg glass-panel p-2 aspect-square overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAIaDtJc5WWg7umGQSbpfal5ABa37osC1FUr8PIdXybNJpp0lKgsvGZ6RhEeHM4ts9tXaArd_FY77P-I04XM2r1xM48_Xz4A2se0qdZtI6iulUUtDejS5A1VQgETIAC_u2SYG3P_rF-WEYoKXMVoqXK__pHozoNoMnFhqVrx9mFMjxVoksNZsk2ioOiPpMWMkTTFKCXjI9_OUnhO8d1cHX-1drAD_KhVIyFAtMSQpeyHuj7Yv9hekR_8_S9WOQ" alt="ZYVEN ONE Acoustic Architecture" class="w-full h-full object-cover rounded-sm" data-stitch-original-src="e60950447cd79be6===../../images/exploded_headphone.jpg">
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: Configurator -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg rounded-xl glass-panel p-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">SKU ZYV-01 · FLAGSHIP ANC</span>
+              <span data-design-text-token="label-sm" class="text-label-sm text-dark-tertiary">★ 4.9 (1,420 Reviews)</span>
+            </div>
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-dark-on-surface">ZYVEN ONE</h1>
+            <p id="pdp-price" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface tabular-nums">$349</p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+              Precision 40mm titanium-coated drivers, -48dB adaptive hybrid ANC, and 50-hour battery life wrapped in CNC-machined aluminum and lambskin memory foam.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-white/10">
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant uppercase">Finish: <strong id="pdp-finish-label" class="text-dark-on-surface">Graphite</strong></span>
+            <div class="flex items-center gap-gutter-md">
+              <button type="button" data-finish="Graphite" data-img="../../images/soniq_one.jpg" aria-label="Graphite" class="pdp-finish w-8 h-8 rounded-full bg-finish-obsidian ring-2 ring-dark-primary ring-offset-2 ring-offset-dark-surface-container-low"></button>
+              <button type="button" data-finish="Silver" data-img="../../images/showcase_silver.jpg" aria-label="Silver" class="pdp-finish w-8 h-8 rounded-full bg-finish-silver border border-dark-outline"></button>
+              <button type="button" data-finish="Electric Blue" data-img="../../images/showcase_midnight.jpg" aria-label="Electric Blue" class="pdp-finish w-8 h-8 rounded-full bg-finish-electric border border-dark-outline"></button>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant uppercase">Edition</span>
+            <div class="grid grid-cols-1 gap-gutter-sm">
+              <button type="button" data-edition="Standard Edition" data-price="349" class="pdp-edition p-gutter-md rounded-lg bg-dark-surface-container-high border border-dark-primary flex items-center justify-between text-left">
+                <div class="flex flex-col">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">Standard Edition</span>
+                  <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant">Headphones + USB-C &amp; 3.5mm braided cables</span>
+                </div>
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface tabular-nums">$349</span>
+              </button>
+              <button type="button" data-edition="Studio Bundle (+ Hard Case)" data-price="389" class="pdp-edition p-gutter-md rounded-lg bg-dark-surface-container border border-dark-outline-variant flex items-center justify-between text-left">
+                <div class="flex flex-col">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">Studio Bundle</span>
+                  <span data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface-variant">Includes Hard-Shell Travel Case + Flight Adapter</span>
+                </div>
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface tabular-nums">$389</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm pt-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="flex items-center rounded-xl glass-panel px-2">
+                <button id="pdp-qty-dec" type="button" aria-label="Decrease quantity" class="w-10 h-12 text-dark-on-surface">-</button>
+                <span id="pdp-qty" data-design-text-token="label-lg" class="w-8 text-center font-label text-label-lg tabular-nums">1</span>
+                <button id="pdp-qty-inc" type="button" aria-label="Increase quantity" class="w-10 h-12 text-dark-on-surface">+</button>
+              </div>
+              <button id="pdp-add-btn" type="button" class="flex-1 py-4 px-6 rounded-xl bg-dark-primary text-dark-on-primary font-label text-label-lg hover:opacity-95 transition-opacity">
+                <span data-design-text-token="label-lg">Add to Bag — $349</span>
+              </button>
+            </div>
+            <a href="../zyven-checkout/ZyvenCheckout.html" class="w-full py-4 px-6 rounded-xl glass-panel text-center text-dark-on-surface hover:bg-dark-surface-container-highest/70 transition-colors">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Buy Now — Express Checkout</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clean, Spacious Editorial Specifications & Details -->
+    <section class="py-section px-gutter-lg bg-dark-surface-container-low border-t border-white/10">
+      <div class="max-w-5xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md border-b border-white/10 pb-gutter-md">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface">Technical Overview</h2>
+          <div class="flex flex-wrap gap-gutter-sm">
+            <button type="button" data-tab="specs" class="pdp-tab px-4 py-2 rounded-xl bg-dark-primary text-dark-on-primary font-label text-label-lg">
+              <span data-design-text-token="label-lg">Specifications</span>
+            </button>
+            <button type="button" data-tab="box" class="pdp-tab px-4 py-2 rounded-xl glass-panel text-dark-on-surface-variant font-label text-label-lg">
+              <span data-design-text-token="label-lg">In the Box</span>
+            </button>
+            <button type="button" data-tab="reviews" class="pdp-tab px-4 py-2 rounded-xl glass-panel text-dark-on-surface-variant font-label text-label-lg">
+              <span data-design-text-token="label-lg">Reviews</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Clean Hairline List: Specs -->
+        <div id="tab-specs" class="divide-y divide-white/10">
+          <div class="py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">Acoustic Drivers</span>
+            <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">40mm Titanium-Coated Dynamic (10Hz – 40kHz)</span>
+          </div>
+          <div class="py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">Noise Cancellation</span>
+            <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">-48dB Hybrid Adaptive · 8 Beamforming Mics</span>
+          </div>
+          <div class="py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">Battery &amp; Rapid Charge</span>
+            <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">50 Hours ANC On · 10 Min = 6 Hours</span>
+          </div>
+          <div class="py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase">Wireless &amp; Wired Audio</span>
+            <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Bluetooth 5.4 (LDAC) · 24-bit/192kHz USB-C DAC</span>
+          </div>
+        </div>
+
+        <!-- Clean Hairline List: In the Box -->
+        <div id="tab-box" hidden class="divide-y divide-white/10">
+          <div class="py-gutter-md flex items-center justify-between">
+            <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">ZYVEN ONE Wireless Headphones</span>
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary">× 1</span>
+          </div>
+          <div class="py-gutter-md flex items-center justify-between">
+            <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Braided USB-C Lossless Audio Cable (1.5m)</span>
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary">× 1</span>
+          </div>
+          <div class="py-gutter-md flex items-center justify-between">
+            <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Analog 3.5mm Studio Cable &amp; 2-Year Care Card</span>
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary">× 1</span>
+          </div>
+        </div>
+
+        <!-- Clean Editorial Reviews -->
+        <div id="tab-reviews" hidden class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+          <article class="p-gutter-lg rounded-xl glass-panel flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-tertiary">★★★★★ · Verified Buyer</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Studio clarity on long flights</h3>
+            <p data-design-text-token="body-md" class="text-body-md text-dark-on-surface-variant">Cabin drone disappears completely. Battery lasted an entire London–Tokyo round trip.</p>
+          </article>
+          <article class="p-gutter-lg rounded-xl glass-panel flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="text-label-sm text-dark-tertiary">★★★★★ · Verified Buyer</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Zero clamping fatigue</h3>
+            <p data-design-text-token="body-md" class="text-body-md text-dark-on-surface-variant">I wear glasses 10 hours a day and these are the first over-ears that never press behind my ears.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Spacious High-Contrast Glassmorphic Footer -->
+  <footer class="bg-dark-surface-container-lowest/90 backdrop-blur-2xl border-t border-white/15 pt-section-sm pb-gutter-xl px-gutter-lg">
+    <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-x-gutter-xl gap-y-gutter-xl p-gutter-xl rounded-2xl glass-panel">
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-2.5 h-2.5 rounded-full bg-dark-primary"></span>
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-on-surface">ZYVEN AUDIO</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface/90 max-w-sm leading-relaxed">
+            Precision acoustic instruments engineered for creators and audiophiles worldwide.
+          </p>
+        </div>
+        <div class="lg:col-span-2 flex flex-col gap-3">
+          <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase mb-1">Shop</span>
+          <a href="../zyven-shop/ZyvenShop.html" data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface hover:text-dark-primary py-0.5 transition-colors">All Headphones</a>
+          <a href="../zyven-checkout/ZyvenCheckout.html" data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface hover:text-dark-primary py-0.5 transition-colors">Checkout</a>
+        </div>
+        <div class="lg:col-span-2 flex flex-col gap-3">
+          <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase mb-1">Support</span>
+          <a href="../zyven-support/ZyvenSupport.html" data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface hover:text-dark-primary py-0.5 transition-colors">Order Tracking</a>
+          <a href="../zyven-support/ZyvenSupport.html" data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface hover:text-dark-primary py-0.5 transition-colors">2-Year Warranty</a>
+        </div>
+        <div class="lg:col-span-3 flex flex-col gap-3">
+          <span data-design-text-token="label-sm" class="text-label-sm text-dark-primary uppercase mb-1">Secure Payments</span>
+          <div class="flex flex-wrap gap-2 pt-1">
+            <span data-design-text-token="label-sm" class="px-3.5 py-1.5 rounded-md bg-dark-surface-container-high border border-white/15 text-label-sm text-dark-on-surface">VISA</span>
+            <span data-design-text-token="label-sm" class="px-3.5 py-1.5 rounded-md bg-dark-surface-container-high border border-white/15 text-label-sm text-dark-on-surface">APPLE PAY</span>
+            <span data-design-text-token="label-sm" class="px-3.5 py-1.5 rounded-md bg-dark-surface-container-high border border-white/15 text-label-sm text-dark-on-surface">PAYPAL</span>
+          </div>
+        </div>
+      </div>
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-gutter-md px-2">
+        <p data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface/80">© 2026 ZYVEN AUDIO INC. All rights reserved.</p>
+        <a href="mailto:support@zyvenaudio.com" data-design-text-token="label-sm" class="text-label-sm text-dark-on-surface hover:text-dark-primary transition-colors">support@zyvenaudio.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Login / Register Modal (Phone + Password Required, Name/City/Province Optional) -->
+  <div id="auth-modal" role="dialog" aria-modal="true" aria-label="Account login and registration" hidden class="fixed inset-0 z-50 flex items-center justify-center p-gutter-lg bg-dark-surface-container-lowest/80 backdrop-blur-md">
+    <div class="w-full max-w-md rounded-xl glass-panel p-gutter-xl flex flex-col gap-gutter-md relative">
+      <button id="auth-close-btn" type="button" aria-label="Close account modal" class="absolute top-4 right-4 w-10 h-10 rounded-xl bg-dark-surface-container-high border border-white/15 text-dark-on-surface flex items-center justify-center">
+        <span class="material-symbols-outlined" aria-hidden="true">close</span>
+      </button>
+      <div class="flex gap-gutter-sm pr-10">
+        <button type="button" data-auth-tab="login" class="auth-tab flex-1 py-2.5 rounded-xl bg-dark-primary text-dark-on-primary font-label text-label-lg">
+          <span data-design-text-token="label-lg">Login</span>
+        </button>
+        <button type="button" data-auth-tab="register" class="auth-tab flex-1 py-2.5 rounded-xl glass-panel text-dark-on-surface-variant font-label text-label-lg">
+          <span data-design-text-token="label-lg">Register</span>
+        </button>
+      </div>
+      <form id="auth-form" class="flex flex-col gap-gutter-sm" novalidate>
+        <input id="auth-phone" type="tel" required placeholder="Mobile Number * (e.g. 09123456789)" aria-label="Mobile Number" class="px-4 py-3 rounded-xl bg-dark-surface-container border border-white/15 text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md">
+        <input id="auth-pass" type="password" required placeholder="Password *" aria-label="Password" class="px-4 py-3 rounded-xl bg-dark-surface-container border border-white/15 text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md">
+        <div id="register-optional-fields" hidden class="flex flex-col gap-gutter-sm pt-1">
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <input type="text" placeholder="First Name (Optional)" aria-label="First Name" class="px-4 py-3 rounded-xl bg-dark-surface-container border border-white/15 text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md">
+            <input type="text" placeholder="Last Name (Optional)" aria-label="Last Name" class="px-4 py-3 rounded-xl bg-dark-surface-container border border-white/15 text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md">
+          </div>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <input type="text" placeholder="City (Optional)" aria-label="City" class="px-4 py-3 rounded-xl bg-dark-surface-container border border-white/15 text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md">
+            <input type="text" placeholder="Province (Optional)" aria-label="Province" class="px-4 py-3 rounded-xl bg-dark-surface-container border border-white/15 text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md">
+          </div>
+        </div>
+        <p id="auth-err" data-design-text-token="label-sm" class="text-label-sm text-dark-tertiary" hidden>Mobile number and password are required.</p>
+        <button type="submit" class="w-full py-3.5 rounded-xl bg-dark-primary text-dark-on-primary font-label text-label-lg mt-1">
+          <span id="auth-submit-lbl" data-design-text-token="label-lg">Sign In</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      let qty = 1, unitPrice = 349;
+      const mainImg = document.getElementById('pdp-main-img');
+      const finishLbl = document.getElementById('pdp-finish-label');
+      const priceEl = document.getElementById('pdp-price');
+      const qtyEl = document.getElementById('pdp-qty');
+      const addBtn = document.getElementById('pdp-add-btn');
+      const navCount = document.getElementById('nav-cart-count');
+      const stage = document.getElementById('pdp-3d-stage');
+
+      if (stage) {
+        stage.addEventListener('pointermove', function (e) {
+          const r = stage.getBoundingClientRect();
+          const rx = ((e.clientY - r.top) / r.height - 0.5) * -10;
+          const ry = ((e.clientX - r.left) / r.width - 0.5) * 12;
+          stage.style.transform = 'perspective(1200px) rotateX(' + rx + 'deg) rotateY(' + ry + 'deg)';
+        });
+        stage.addEventListener('pointerleave', function () {
+          stage.style.transform = 'perspective(1200px) rotateX(0deg) rotateY(0deg)';
+        });
+      }
+
+      function updateBtn() { if (addBtn) addBtn.querySelector('span').textContent = 'Add to Bag — $' + (unitPrice * qty); }
+
+      document.querySelectorAll('.pdp-thumb').forEach(function (t) {
+        t.addEventListener('click', function () {
+          if (mainImg) mainImg.src = t.getAttribute('data-thumb');
+          document.querySelectorAll('.pdp-thumb').forEach(function (o) {
+            o.classList.toggle('border-2', o === t);
+            o.classList.toggle('border-dark-primary', o === t);
+          });
+        });
+      });
+
+      document.querySelectorAll('.pdp-finish').forEach(function (f) {
+        f.addEventListener('click', function () {
+          if (finishLbl) finishLbl.textContent = f.getAttribute('data-finish');
+          if (mainImg) mainImg.src = f.getAttribute('data-img');
+          document.querySelectorAll('.pdp-finish').forEach(function (o) {
+            const act = o === f;
+            o.classList.toggle('ring-2', act);
+            o.classList.toggle('ring-dark-primary', act);
+            o.classList.toggle('ring-offset-2', act);
+            o.classList.toggle('ring-offset-dark-surface-container-low', act);
+          });
+        });
+      });
+
+      document.querySelectorAll('.pdp-edition').forEach(function (ed) {
+        ed.addEventListener('click', function () {
+          unitPrice = Number(ed.getAttribute('data-price'));
+          if (priceEl) priceEl.textContent = '$' + unitPrice;
+          document.querySelectorAll('.pdp-edition').forEach(function (o) {
+            const act = o === ed;
+            o.classList.toggle('bg-dark-surface-container-high', act);
+            o.classList.toggle('border-dark-primary', act);
+            o.classList.toggle('bg-dark-surface-container', !act);
+            o.classList.toggle('border-dark-outline-variant', !act);
+          });
+          updateBtn();
+        });
+      });
+
+      document.getElementById('pdp-qty-dec').addEventListener('click', function () { if (qty > 1) { qty -= 1; qtyEl.textContent = String(qty); updateBtn(); } });
+      document.getElementById('pdp-qty-inc').addEventListener('click', function () { qty += 1; qtyEl.textContent = String(qty); updateBtn(); });
+      if (addBtn) {
+        addBtn.addEventListener('click', function () {
+          if (navCount) navCount.textContent = String(Number(navCount.textContent || 0) + qty);
+          addBtn.querySelector('span').textContent = 'Added to Bag ✓';
+          setTimeout(updateBtn, 1400);
+        });
+      }
+
+      document.querySelectorAll('.pdp-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const id = tab.getAttribute('data-tab');
+          ['specs', 'box', 'reviews'].forEach(function (k) { document.getElementById('tab-' + k).hidden = k !== id; });
+          document.querySelectorAll('.pdp-tab').forEach(function (o) {
+            const act = o === tab;
+            o.classList.toggle('bg-dark-primary', act);
+            o.classList.toggle('text-dark-on-primary', act);
+            o.classList.toggle('glass-panel', !act);
+            o.classList.toggle('text-dark-on-surface-variant', !act);
+          });
+        });
+      });
+
+      // Auth Modal Logic
+      const authModal = document.getElementById('auth-modal');
+      const openAuth = document.getElementById('open-auth-btn');
+      const closeAuth = document.getElementById('auth-close-btn');
+      const regFields = document.getElementById('register-optional-fields');
+      const authSubmitLbl = document.getElementById('auth-submit-lbl');
+      if (openAuth && authModal) openAuth.addEventListener('click', function () { authModal.hidden = false; });
+      if (closeAuth && authModal) closeAuth.addEventListener('click', function () { authModal.hidden = true; });
+      document.querySelectorAll('.auth-tab').forEach(function (t) {
+        t.addEventListener('click', function () {
+          const isReg = t.getAttribute('data-auth-tab') === 'register';
+          regFields.hidden = !isReg;
+          authSubmitLbl.textContent = isReg ? 'Create Account' : 'Sign In';
+          document.querySelectorAll('.auth-tab').forEach(function (o) {
+            const act = o === t;
+            o.classList.toggle('bg-dark-primary', act);
+            o.classList.toggle('text-dark-on-primary', act);
+            o.classList.toggle('glass-panel', !act);
+            o.classList.toggle('text-dark-on-surface-variant', !act);
+          });
+        });
+      });
+      document.getElementById('auth-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const ph = document.getElementById('auth-phone').value.trim();
+        const pw = document.getElementById('auth-pass').value.trim();
+        if (!ph || !pw) { document.getElementById('auth-err').hidden = false; return; }
+        document.getElementById('auth-err').hidden = true;
+        document.getElementById('nav-auth-label').textContent = ph.slice(-4);
+        authModal.hidden = true;
+      });
+    })();
+  </script>
+
+
+</body></html>
